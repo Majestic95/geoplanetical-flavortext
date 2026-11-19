@@ -1,0 +1,5838 @@
+{
+  "build": "26734764",
+  "count": 272,
+  "languages": [
+    "cs",
+    "de",
+    "el",
+    "en",
+    "es",
+    "fr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "pl",
+    "pt-BR",
+    "ru",
+    "th",
+    "tr",
+    "uk",
+    "zh-Hans"
+  ],
+  "domains": [
+    {
+      "id": "agriculture",
+      "name": "Agriculture",
+      "count": 12
+    },
+    {
+      "id": "food_water",
+      "name": "Food & water",
+      "count": 12
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "count": 12
+    },
+    {
+      "id": "biotech",
+      "name": "Biotechnology",
+      "count": 12
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "count": 12
+    },
+    {
+      "id": "grid_storage",
+      "name": "Grids & storage",
+      "count": 12
+    },
+    {
+      "id": "materials_chemistry",
+      "name": "Materials & chemistry",
+      "count": 12
+    },
+    {
+      "id": "industry",
+      "name": "Industry",
+      "count": 12
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "count": 12
+    },
+    {
+      "id": "transport_logistics",
+      "name": "Transport & logistics",
+      "count": 12
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "count": 12
+    },
+    {
+      "id": "computing_data",
+      "name": "Computing & data",
+      "count": 12
+    },
+    {
+      "id": "telecom_cyber",
+      "name": "Telecoms & cyber defense",
+      "count": 12
+    },
+    {
+      "id": "ai_robotics",
+      "name": "AI & robotics",
+      "count": 12
+    },
+    {
+      "id": "public_systems",
+      "name": "Public systems",
+      "count": 12
+    },
+    {
+      "id": "climate_environment",
+      "name": "Climate & environment",
+      "count": 12
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "count": 13
+    },
+    {
+      "id": "defense_conventional",
+      "name": "Conventional defense",
+      "count": 58
+    },
+    {
+      "id": "strategic_technologies",
+      "name": "Strategic technologies",
+      "count": 9
+    }
+  ],
+  "unnamed": [],
+  "orphanNames": [
+    "defense_land_naval.combined_arms",
+    "defense_land_naval.armor_fire_control",
+    "defense_land_naval.active_protection",
+    "defense_land_naval.precision_artillery",
+    "defense_land_naval.tactical_drones",
+    "defense_land_naval.battlefield_network",
+    "defense_land_naval.naval_architecture",
+    "defense_land_naval.underwater_acoustics",
+    "defense_land_naval.carrier_operations",
+    "defense_land_naval.area_air_defense",
+    "defense_land_naval.autonomous_subsea",
+    "defense_air_strategic.advanced_radars",
+    "defense_air_strategic.bvr_weapons",
+    "defense_air_strategic.integrated_air_defense",
+    "defense_air_strategic.electronic_warfare",
+    "defense_air_strategic.ucav_swarms",
+    "defense_air_strategic.hypersonics",
+    "defense_air_strategic.space_c4isr",
+    "strategic_technologies.directed_energy_weapons",
+    "defense_air_strategic.fifth_generation_fighter"
+  ],
+  "nodes": [
+    {
+      "id": "agriculture.irrigation",
+      "domain": "agriculture",
+      "tier": 0,
+      "cost": 40,
+      "name": {
+        "en": "Advanced irrigation",
+        "fr": "Irrigation maîtrisée"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "agriculture.soil_science",
+        "agriculture.water_efficient_irrigation"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Wheat & grains, Rice, Maize, Fruits & vegetables, Roots & tubers"
+      ]
+    },
+    {
+      "id": "agriculture.mechanization",
+      "domain": "agriculture",
+      "tier": 0,
+      "cost": 48,
+      "name": {
+        "en": "Agricultural mechanization",
+        "fr": "Mécanisation agricole"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "agriculture.cold_chain",
+        "agriculture.precision_farming"
+      ],
+      "effects": [
+        "Labor productivity +27%: Wheat & grains, Rice, Maize, Soybeans, Sugar, Raw timber, Rubber, Roots & tubers, Coffee & cocoa, Palm oil"
+      ]
+    },
+    {
+      "id": "agriculture.soil_science",
+      "domain": "agriculture",
+      "tier": 0,
+      "cost": 52,
+      "name": {
+        "en": "Soil science",
+        "fr": "Science des sols"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.irrigation"
+      ],
+      "unlocks": [
+        "agriculture.hybrid_selection",
+        "agriculture.integrated_protection",
+        "climate_environment.ecosystem_restoration"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Wheat & grains, Rice, Maize, Soybeans, Coffee & cocoa, Roots & tubers"
+      ]
+    },
+    {
+      "id": "agriculture.hybrid_selection",
+      "domain": "agriculture",
+      "tier": 1,
+      "cost": 78,
+      "name": {
+        "en": "Hybrid breeding",
+        "fr": "Sélection hybride"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.soil_science"
+      ],
+      "unlocks": [
+        "agriculture.genomic_selection"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Wheat & grains, Rice, Maize, Soybeans, Roots & tubers"
+      ]
+    },
+    {
+      "id": "agriculture.integrated_protection",
+      "domain": "agriculture",
+      "tier": 1,
+      "cost": 84,
+      "name": {
+        "en": "Integrated crop protection",
+        "fr": "Protection intégrée des cultures"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.soil_science"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Fruits & vegetables, Coffee & cocoa, Palm oil, Cotton & fibers, Roots & tubers, Rubber, Sugar"
+      ]
+    },
+    {
+      "id": "agriculture.cold_chain",
+      "domain": "food_water",
+      "tier": 1,
+      "cost": 92,
+      "name": {
+        "en": "Cold chain",
+        "fr": "Chaîne du froid"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.mechanization"
+      ],
+      "unlocks": [
+        "health_biotech.vaccination_cold_chain"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Fish, Dairy products, Fruits & vegetables, Processed food"
+      ]
+    },
+    {
+      "id": "agriculture.precision_farming",
+      "domain": "agriculture",
+      "tier": 2,
+      "cost": 160,
+      "name": {
+        "en": "Precision agriculture",
+        "fr": "Agriculture de précision"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.mechanization",
+        "digital.mobile_broadband",
+        "space.earth_observation"
+      ],
+      "unlocks": [
+        "agriculture.controlled_environment",
+        "agriculture.agricultural_robotics"
+      ],
+      "effects": [
+        "Labor productivity +24%: Wheat & grains, Rice, Maize, Soybeans, Cotton & fibers, Livestock, Dairy products, Fish"
+      ]
+    },
+    {
+      "id": "agriculture.genomic_selection",
+      "domain": "agriculture",
+      "tier": 2,
+      "cost": 180,
+      "name": {
+        "en": "Genomic selection",
+        "fr": "Sélection génomique"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.hybrid_selection",
+        "health_biotech.genomics"
+      ],
+      "unlocks": [
+        "agriculture.gene_edited_crops"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Livestock, Dairy products, Wheat & grains, Soybeans"
+      ]
+    },
+    {
+      "id": "agriculture.gene_edited_crops",
+      "domain": "agriculture",
+      "tier": 2,
+      "cost": 210,
+      "name": {
+        "en": "Gene-edited crops",
+        "fr": "Cultures éditées génétiquement"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.genomic_selection",
+        "health_biotech.gene_editing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Wheat & grains, Rice, Maize, Soybeans"
+      ]
+    },
+    {
+      "id": "agriculture.controlled_environment",
+      "domain": "agriculture",
+      "tier": 3,
+      "cost": 330,
+      "name": {
+        "en": "Controlled-environment agriculture",
+        "fr": "Culture en environnement contrôlé"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.precision_farming",
+        "energy.smart_grid"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +36%: Fruits & vegetables"
+      ]
+    },
+    {
+      "id": "agriculture.agricultural_robotics",
+      "domain": "agriculture",
+      "tier": 3,
+      "cost": 390,
+      "name": {
+        "en": "Agricultural robotics",
+        "fr": "Robotique agricole"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.precision_farming",
+        "industry.autonomous_factories"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +36%: Wheat & grains, Rice, Maize, Fruits & vegetables"
+      ]
+    },
+    {
+      "id": "agriculture.cellular_proteins",
+      "domain": "food_water",
+      "tier": 3,
+      "cost": 430,
+      "name": {
+        "en": "Cellular proteins",
+        "fr": "Protéines cellulaires"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.synthetic_biology",
+        "industry.ultraprecision_recycling"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +30%: Processed food"
+      ]
+    },
+    {
+      "id": "extraction_materials.geophysical_prospecting",
+      "domain": "materials_chemistry",
+      "tier": 0,
+      "cost": 46,
+      "name": {
+        "en": "Geophysical prospecting",
+        "fr": "Prospection géophysique"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "extraction_materials.deepwater",
+        "extraction_materials.advanced_ore_processing",
+        "energy.geothermal_systems"
+      ],
+      "effects": [
+        "Labor productivity +12%: Iron ore, Bauxite, Copper ore, Gold, Rare earths, Platinum-group metals, Lithium, Cobalt, Nickel, Phosphate, Potash, Manganese & chromium, Tin, Diamonds, Uranium"
+      ]
+    },
+    {
+      "id": "extraction_materials.conventional_drilling",
+      "domain": "materials_chemistry",
+      "tier": 0,
+      "cost": 54,
+      "name": {
+        "en": "Conventional drilling",
+        "fr": "Forage conventionnel"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "extraction_materials.horizontal_fracturing",
+        "extraction_materials.deepwater",
+        "extraction_materials.heavy_oil"
+      ],
+      "effects": [
+        "Unlocks capability: extraction:conventionnel"
+      ]
+    },
+    {
+      "id": "extraction_materials.horizontal_fracturing",
+      "domain": "materials_chemistry",
+      "tier": 1,
+      "cost": 105,
+      "name": {
+        "en": "Horizontal drilling and fracturing",
+        "fr": "Forage horizontal et fracturation"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.conventional_drilling"
+      ],
+      "unlocks": [
+        "energy.enhanced_geothermal"
+      ],
+      "effects": [
+        "Unlocks capability: extraction:schiste"
+      ]
+    },
+    {
+      "id": "extraction_materials.deepwater",
+      "domain": "materials_chemistry",
+      "tier": 1,
+      "cost": 125,
+      "name": {
+        "en": "Deepwater extraction",
+        "fr": "Extraction en eaux profondes"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.geophysical_prospecting",
+        "extraction_materials.conventional_drilling"
+      ],
+      "unlocks": [
+        "extraction_materials.arctic_extraction",
+        "energy.carbon_capture"
+      ],
+      "effects": [
+        "Unlocks capability: extraction:deepwater"
+      ]
+    },
+    {
+      "id": "extraction_materials.heavy_oil",
+      "domain": "materials_chemistry",
+      "tier": 1,
+      "cost": 118,
+      "name": {
+        "en": "Heavy oil",
+        "fr": "Pétroles lourds"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.conventional_drilling"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: extraction:lourds"
+      ]
+    },
+    {
+      "id": "extraction_materials.arctic_extraction",
+      "domain": "materials_chemistry",
+      "tier": 2,
+      "cost": 210,
+      "name": {
+        "en": "Arctic extraction",
+        "fr": "Extraction arctique"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.deepwater"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: extraction:arctique"
+      ]
+    },
+    {
+      "id": "extraction_materials.advanced_ore_processing",
+      "domain": "materials_chemistry",
+      "tier": 1,
+      "cost": 96,
+      "name": {
+        "en": "Advanced ore processing",
+        "fr": "Traitement avancé des minerais"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.geophysical_prospecting"
+      ],
+      "unlocks": [
+        "extraction_materials.rare_earth_separation",
+        "extraction_materials.light_alloys_composites",
+        "energy.fission_gen23",
+        "strategic_technologies.uranium_enrichment"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Iron ore, Bauxite, Copper ore, Nickel, Gold, Platinum-group metals, Phosphate, Potash, Manganese & chromium, Tin, Diamonds, Industrial minerals"
+      ]
+    },
+    {
+      "id": "extraction_materials.rare_earth_separation",
+      "domain": "materials_chemistry",
+      "tier": 2,
+      "cost": 185,
+      "name": {
+        "en": "Rare earth separation",
+        "fr": "Séparation des terres rares"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.advanced_ore_processing"
+      ],
+      "unlocks": [
+        "energy.grid_storage",
+        "space.helium3_cycle",
+        "grid_storage.long_duration_storage"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Rare earths, Lithium, Cobalt"
+      ]
+    },
+    {
+      "id": "extraction_materials.light_alloys_composites",
+      "domain": "materials_chemistry",
+      "tier": 2,
+      "cost": 170,
+      "name": {
+        "en": "Lightweight alloys and composites",
+        "fr": "Alliages légers et composites"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.advanced_ore_processing",
+        "industry.quality_metrology"
+      ],
+      "unlocks": [
+        "extraction_materials.superalloys",
+        "industry.additive_manufacturing",
+        "transport_aerospace.civil_jet_airframe",
+        "transport_aerospace.composite_airframes",
+        "military.attackHeli.g5",
+        "military.drone.g5",
+        "defense_air_strategic.low_observable"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Aluminum, Aerospace components, Auto components"
+      ]
+    },
+    {
+      "id": "extraction_materials.superalloys",
+      "domain": "materials_chemistry",
+      "tier": 2,
+      "cost": 215,
+      "name": {
+        "en": "Superalloys",
+        "fr": "Superalliages"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "extraction_materials.advanced_ceramics",
+        "energy.fusion_dt",
+        "transport_aerospace.modern_turbofans"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Specialty chemicals, Aerospace components, Machinery & equipment"
+      ]
+    },
+    {
+      "id": "extraction_materials.advanced_ceramics",
+      "domain": "materials_chemistry",
+      "tier": 3,
+      "cost": 320,
+      "name": {
+        "en": "Advanced ceramics",
+        "fr": "Céramiques avancées"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.superalloys"
+      ],
+      "unlocks": [
+        "extraction_materials.functional_nanomaterials",
+        "digital.advanced_lithography",
+        "military.missile.g6",
+        "military.launcher.g6",
+        "space.radiation_protection",
+        "electronics.wide_bandgap_semiconductors"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Specialty chemicals, Electronic components, Medical devices"
+      ]
+    },
+    {
+      "id": "extraction_materials.functional_nanomaterials",
+      "domain": "materials_chemistry",
+      "tier": 3,
+      "cost": 410,
+      "name": {
+        "en": "Functional nanomaterials",
+        "fr": "Nanomatériaux fonctionnels"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.advanced_ceramics",
+        "digital.advanced_lithography"
+      ],
+      "unlocks": [
+        "industry.ultraprecision_recycling",
+        "energy.fusion_helium3",
+        "digital.quantum_sensing",
+        "grid_storage.superconducting_transmission",
+        "construction.self_healing_materials",
+        "computing_data.neuromorphic_computing"
+      ],
+      "effects": [
+        "Maximum capacity +30%: Specialty chemicals, Semiconductors, Batteries"
+      ]
+    },
+    {
+      "id": "industry.electrification",
+      "domain": "industry",
+      "tier": 0,
+      "cost": 42,
+      "name": {
+        "en": "Industrial electrification",
+        "fr": "Électrification industrielle"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "industry.cnc_machine_tools",
+        "energy.national_grid_hvdc",
+        "digital.cloud_computing",
+        "transport_aerospace.electrified_rail",
+        "grid_storage.ac_transmission",
+        "construction.mechanized_civil_engineering",
+        "electronics.industrial_electronics",
+        "electronics.power_electronics"
+      ],
+      "effects": [
+        "Labor productivity +12%: Steel, Construction materials, Paper & packaging, Processed food"
+      ]
+    },
+    {
+      "id": "industry.standardized_production",
+      "domain": "industry",
+      "tier": 0,
+      "cost": 50,
+      "name": {
+        "en": "Standardized production",
+        "fr": "Production standardisée"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "industry.quality_metrology",
+        "industry.modular_construction",
+        "health_biotech.generic_medicines",
+        "food_water.industrial_food_processing",
+        "biotech.fermentation_bioprocessing",
+        "military.industry.ammunition"
+      ],
+      "effects": [
+        "Labor productivity +15%: Metal products, Fabric, Wood products, Consumer goods, Clothing, Furniture, Luxury goods, Tobacco, Ammunition, Military explosives"
+      ]
+    },
+    {
+      "id": "industry.quality_metrology",
+      "domain": "industry",
+      "tier": 0,
+      "cost": 58,
+      "name": {
+        "en": "Metrology and quality control",
+        "fr": "Métrologie et qualité"
+      },
+      "generated": false,
+      "requires": [
+        "industry.standardized_production"
+      ],
+      "unlocks": [
+        "extraction_materials.light_alloys_composites",
+        "industry.cnc_machine_tools",
+        "energy.combined_cycle",
+        "energy.fission_gen23",
+        "digital.chip_design",
+        "health_biotech.medical_imaging",
+        "transport_aerospace.high_speed_rail",
+        "construction.seismic_engineering",
+        "electronics.transistor_manufacturing",
+        "military.industry.land_weapons",
+        "military.industry.naval_military",
+        "military.industry.military_electronics",
+        "military.industry.ammunition"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Machinery & equipment, Auto components, Electronic components, Trucks and buses, Construction equipment, Consumer goods, Furniture, Clothing, Luxury goods"
+      ]
+    },
+    {
+      "id": "industry.cnc_machine_tools",
+      "domain": "industry",
+      "tier": 1,
+      "cost": 92,
+      "name": {
+        "en": "CNC machine tools",
+        "fr": "Machines-outils à commande numérique"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology",
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "industry.process_automation",
+        "industry.additive_manufacturing",
+        "transport_aerospace.efficient_shipbuilding",
+        "transport_aerospace.civil_jet_airframe",
+        "military.mbt.g3",
+        "military.ifv.g3",
+        "military.arty.g3",
+        "grid_storage.pumped_hydro",
+        "construction.tunnel_boring",
+        "military.industry.land_weapons",
+        "military.industry.naval_military"
+      ],
+      "effects": [
+        "Labor productivity +21%: Machinery & equipment, Metal products, Construction equipment, Military land systems, Military aircraft, Military vessels"
+      ]
+    },
+    {
+      "id": "industry.process_automation",
+      "domain": "industry",
+      "tier": 1,
+      "cost": 105,
+      "name": {
+        "en": "Process automation",
+        "fr": "Automatisation des procédés"
+      },
+      "generated": false,
+      "requires": [
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [
+        "industry.industrial_robotics",
+        "energy.hydrogen_synfuels",
+        "digital.mature_fabs",
+        "health_biotech.bioproduction_mrna",
+        "food_water.precision_fermentation",
+        "industry.industrial_heat_pumps",
+        "ai_robotics.industrial_control_software",
+        "climate_environment.circular_economy",
+        "military.industry.military_aircraft",
+        "military.industry.missile_systems"
+      ],
+      "effects": [
+        "Labor productivity +21%: Chemicals, Steel, Aluminum, Refined fuels, Crude oil, Natural gas, Coal, Hydrogen, Biofuels, Carbon feedstock, Base metals, Specialty chemicals, Plastics, Fertilizer"
+      ]
+    },
+    {
+      "id": "industry.industrial_robotics",
+      "domain": "industry",
+      "tier": 2,
+      "cost": 165,
+      "name": {
+        "en": "Industrial robotics",
+        "fr": "Robotique industrielle"
+      },
+      "generated": false,
+      "requires": [
+        "industry.process_automation",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "industry.flexible_manufacturing",
+        "health.robotic_surgery",
+        "construction.automated_construction",
+        "ai_robotics.general_purpose_robotics"
+      ],
+      "effects": [
+        "Labor productivity +27%: Automobiles, Trucks and buses, Consumer electronics, Machinery & equipment, Auto components, Aerospace components, Batteries, Medical devices"
+      ]
+    },
+    {
+      "id": "industry.flexible_manufacturing",
+      "domain": "industry",
+      "tier": 2,
+      "cost": 185,
+      "name": {
+        "en": "Flexible manufacturing",
+        "fr": "Production flexible"
+      },
+      "generated": false,
+      "requires": [
+        "industry.industrial_robotics"
+      ],
+      "unlocks": [
+        "industry.digital_twins",
+        "digital.advanced_lithography"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Auto components, Aerospace components, Medical devices, Fabric, Military land systems, Military aircraft, Military vessels, Ammunition"
+      ]
+    },
+    {
+      "id": "industry.modular_construction",
+      "domain": "construction",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Modular construction",
+        "fr": "Construction modulaire"
+      },
+      "generated": false,
+      "requires": [
+        "industry.standardized_production"
+      ],
+      "unlocks": [
+        "energy.advanced_fission_smr",
+        "construction.prefabricated_housing"
+      ],
+      "effects": [
+        "Labor productivity +24%: Construction (buildings & infrastructure), Construction materials, Construction equipment"
+      ]
+    },
+    {
+      "id": "industry.additive_manufacturing",
+      "domain": "industry",
+      "tier": 2,
+      "cost": 205,
+      "name": {
+        "en": "Additive manufacturing",
+        "fr": "Fabrication additive"
+      },
+      "generated": false,
+      "requires": [
+        "industry.cnc_machine_tools",
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "industry.ultraprecision_recycling",
+        "health_biotech.cultivated_organs"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Metal products, Aerospace components, Medical devices"
+      ]
+    },
+    {
+      "id": "industry.digital_twins",
+      "domain": "industry",
+      "tier": 3,
+      "cost": 300,
+      "name": {
+        "en": "Digital twins",
+        "fr": "Jumeaux numériques"
+      },
+      "generated": false,
+      "requires": [
+        "industry.flexible_manufacturing",
+        "digital.cloud_computing"
+      ],
+      "unlocks": [
+        "industry.autonomous_factories",
+        "space.reusable_launchers"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Machinery & equipment, Civilian ships, Aerospace & defense"
+      ]
+    },
+    {
+      "id": "industry.autonomous_factories",
+      "domain": "industry",
+      "tier": 3,
+      "cost": 390,
+      "name": {
+        "en": "Autonomous factories",
+        "fr": "Usines autonomes"
+      },
+      "generated": false,
+      "requires": [
+        "industry.digital_twins",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [
+        "agriculture.agricultural_robotics"
+      ],
+      "effects": [
+        "Labor productivity +39%: Automobiles, Trucks and buses, Consumer electronics, Machinery & equipment, Semiconductors"
+      ]
+    },
+    {
+      "id": "industry.ultraprecision_recycling",
+      "domain": "industry",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Ultra-precise recycling",
+        "fr": "Recyclage ultraprécis"
+      },
+      "generated": false,
+      "requires": [
+        "industry.additive_manufacturing",
+        "extraction_materials.functional_nanomaterials"
+      ],
+      "unlocks": [
+        "agriculture.cellular_proteins"
+      ],
+      "effects": [
+        "Maximum capacity +36%: Waste & recycling, Base metals, Rare earths"
+      ]
+    },
+    {
+      "id": "energy.advanced_refining",
+      "domain": "energy",
+      "tier": 0,
+      "cost": 55,
+      "name": {
+        "en": "Advanced refining",
+        "fr": "Raffinage avancé"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Refined fuels, Chemicals, Biofuels"
+      ]
+    },
+    {
+      "id": "energy.combined_cycle",
+      "domain": "energy",
+      "tier": 1,
+      "cost": 88,
+      "name": {
+        "en": "Combined cycle",
+        "fr": "Cycle combiné"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology"
+      ],
+      "unlocks": [
+        "energy.carbon_capture"
+      ],
+      "effects": [
+        "Future power project design +4%: gas"
+      ]
+    },
+    {
+      "id": "energy.national_grid_hvdc",
+      "domain": "grid_storage",
+      "tier": 1,
+      "cost": 105,
+      "name": {
+        "en": "National high-voltage grid",
+        "fr": "Réseau national haute tension"
+      },
+      "generated": false,
+      "requires": [
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "energy.utility_renewables",
+        "energy.smart_grid",
+        "grid_storage.interconnectors",
+        "grid_storage.superconducting_transmission"
+      ],
+      "effects": [
+        "Labor productivity +12%: Telecom equipment"
+      ]
+    },
+    {
+      "id": "energy.fission_gen23",
+      "domain": "energy",
+      "tier": 1,
+      "cost": 145,
+      "name": {
+        "en": "Generation II-III fission",
+        "fr": "Fission de générations II-III"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology",
+        "extraction_materials.advanced_ore_processing"
+      ],
+      "unlocks": [
+        "energy.advanced_fission_smr",
+        "defense_land_naval.naval_nuclear_propulsion",
+        "defense_air_strategic.nuclear_command",
+        "strategic_technologies.uranium_enrichment"
+      ],
+      "effects": [
+        "Future power project design +6%: nuclear"
+      ]
+    },
+    {
+      "id": "energy.utility_renewables",
+      "domain": "energy",
+      "tier": 1,
+      "cost": 115,
+      "name": {
+        "en": "Utility-scale renewables",
+        "fr": "Renouvelables à grande échelle"
+      },
+      "generated": false,
+      "requires": [
+        "energy.national_grid_hvdc"
+      ],
+      "unlocks": [
+        "energy.grid_storage",
+        "energy.hydrogen_synfuels",
+        "food_water.desalination",
+        "energy.offshore_wind",
+        "industry.industrial_heat_pumps"
+      ],
+      "effects": [
+        "Future power project design +8%: wind, solar"
+      ]
+    },
+    {
+      "id": "energy.grid_storage",
+      "domain": "grid_storage",
+      "tier": 2,
+      "cost": 175,
+      "name": {
+        "en": "Grid storage",
+        "fr": "Stockage de réseau"
+      },
+      "generated": false,
+      "requires": [
+        "energy.utility_renewables",
+        "extraction_materials.rare_earth_separation"
+      ],
+      "unlocks": [
+        "transport_aerospace.electric_mobility",
+        "grid_storage.long_duration_storage"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Batteries"
+      ]
+    },
+    {
+      "id": "energy.smart_grid",
+      "domain": "grid_storage",
+      "tier": 2,
+      "cost": 165,
+      "name": {
+        "en": "Smart grid",
+        "fr": "Réseau électrique intelligent"
+      },
+      "generated": false,
+      "requires": [
+        "energy.national_grid_hvdc",
+        "digital.cloud_computing"
+      ],
+      "unlocks": [
+        "agriculture.controlled_environment",
+        "food_water.wastewater_reuse",
+        "grid_storage.demand_response",
+        "construction.high_performance_buildings"
+      ],
+      "effects": [
+        "Labor productivity +18%: Telecommunications"
+      ]
+    },
+    {
+      "id": "energy.advanced_fission_smr",
+      "domain": "energy",
+      "tier": 2,
+      "cost": 240,
+      "name": {
+        "en": "Advanced fission and small modular reactors",
+        "fr": "Fission avancée et petits réacteurs"
+      },
+      "generated": false,
+      "requires": [
+        "energy.fission_gen23",
+        "industry.modular_construction"
+      ],
+      "unlocks": [
+        "energy.fusion_dt",
+        "military.sam.g6",
+        "space.advanced_surface_power"
+      ],
+      "effects": [
+        "Future power project design +10%: nuclear"
+      ]
+    },
+    {
+      "id": "energy.hydrogen_synfuels",
+      "domain": "energy",
+      "tier": 2,
+      "cost": 225,
+      "name": {
+        "en": "Hydrogen and synthetic fuels",
+        "fr": "Hydrogène et carburants de synthèse"
+      },
+      "generated": false,
+      "requires": [
+        "energy.utility_renewables",
+        "industry.process_automation"
+      ],
+      "unlocks": [
+        "transport_aerospace.low_carbon_aviation"
+      ],
+      "effects": [
+        "Unlocks capability: hydrogen_routes"
+      ]
+    },
+    {
+      "id": "energy.carbon_capture",
+      "domain": "energy",
+      "tier": 2,
+      "cost": 235,
+      "name": {
+        "en": "Carbon capture",
+        "fr": "Captage du carbone"
+      },
+      "generated": false,
+      "requires": [
+        "energy.combined_cycle",
+        "extraction_materials.deepwater"
+      ],
+      "unlocks": [
+        "construction.carbon_negative_concrete",
+        "climate_environment.carbon_removal"
+      ],
+      "effects": [
+        "Unlocks capability: carbon_feedstock_routes"
+      ]
+    },
+    {
+      "id": "energy.fusion_dt",
+      "domain": "energy",
+      "tier": 3,
+      "cost": 520,
+      "name": {
+        "en": "Deuterium-tritium fusion",
+        "fr": "Fusion deutérium-tritium"
+      },
+      "generated": false,
+      "requires": [
+        "energy.advanced_fission_smr",
+        "extraction_materials.superalloys",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [
+        "energy.fusion_helium3",
+        "space.interplanetary_logistics"
+      ],
+      "effects": [
+        "Labor productivity +18%: R&D, Industrial gases"
+      ]
+    },
+    {
+      "id": "energy.fusion_helium3",
+      "domain": "energy",
+      "tier": 3,
+      "cost": 760,
+      "name": {
+        "en": "Helium-3 fusion",
+        "fr": "Fusion à l'hélium-3"
+      },
+      "generated": false,
+      "requires": [
+        "energy.fusion_dt",
+        "space.helium3_cycle",
+        "extraction_materials.functional_nanomaterials"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Future power project design +8%: fusion_he3"
+      ]
+    },
+    {
+      "id": "digital.fixed_internet",
+      "domain": "telecom_cyber",
+      "tier": 0,
+      "cost": 45,
+      "name": {
+        "en": "Fixed internet",
+        "fr": "Internet fixe"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "digital.mobile_broadband",
+        "digital.cloud_computing",
+        "grid_storage.microgrids",
+        "computing_data.distributed_systems",
+        "telecom_cyber.fiber_optics",
+        "telecom_cyber.sovereign_internet_exchange"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Telecommunications, Software & digital, Education"
+      ]
+    },
+    {
+      "id": "digital.mobile_broadband",
+      "domain": "telecom_cyber",
+      "tier": 1,
+      "cost": 76,
+      "name": {
+        "en": "Mobile broadband",
+        "fr": "Haut débit mobile"
+      },
+      "generated": false,
+      "requires": [
+        "digital.fixed_internet"
+      ],
+      "unlocks": [
+        "agriculture.precision_farming",
+        "digital.digital_identity_services",
+        "computing_data.edge_computing",
+        "telecom_cyber.five_g_networks"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Telecommunications, Internet platforms, Retail trade, Hotels, Restaurants, Tourism, Personal services, Recreation & culture, Media & video games"
+      ]
+    },
+    {
+      "id": "digital.cloud_computing",
+      "domain": "computing_data",
+      "tier": 1,
+      "cost": 105,
+      "name": {
+        "en": "Cloud computing",
+        "fr": "Informatique en nuage"
+      },
+      "generated": false,
+      "requires": [
+        "digital.fixed_internet",
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "industry.digital_twins",
+        "energy.smart_grid",
+        "digital.digital_identity_services",
+        "digital.systemic_cybersecurity",
+        "digital.machine_learning",
+        "health_biotech.genomics",
+        "grid_storage.demand_response",
+        "computing_data.edge_computing"
+      ],
+      "effects": [
+        "Labor productivity +18%: Software & digital, Business services, Banking"
+      ]
+    },
+    {
+      "id": "digital.digital_identity_services",
+      "domain": "public_systems",
+      "tier": 1,
+      "cost": 94,
+      "name": {
+        "en": "Digital identity and services",
+        "fr": "Identité et services numériques"
+      },
+      "generated": false,
+      "requires": [
+        "digital.mobile_broadband",
+        "digital.cloud_computing"
+      ],
+      "unlocks": [
+        "food_water.smart_water_networks",
+        "public_systems.interoperable_government",
+        "public_systems.digital_democracy"
+      ],
+      "effects": [
+        "Labor productivity +15%: Public administration, Banking, Insurance"
+      ]
+    },
+    {
+      "id": "digital.chip_design",
+      "domain": "electronics",
+      "tier": 1,
+      "cost": 125,
+      "name": {
+        "en": "Chip design",
+        "fr": "Conception de puces"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology"
+      ],
+      "unlocks": [
+        "industry.industrial_robotics",
+        "digital.mature_fabs",
+        "digital.machine_learning",
+        "health_biotech.medical_imaging",
+        "military.mbt.g4",
+        "military.ifv.g4",
+        "military.arty.g4",
+        "military.sam.g4",
+        "computing_data.supercomputing",
+        "ai_robotics.computer_vision",
+        "strategic_technologies.early_warning_networks"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Semiconductors, Electronic components"
+      ]
+    },
+    {
+      "id": "digital.mature_fabs",
+      "domain": "electronics",
+      "tier": 2,
+      "cost": 190,
+      "name": {
+        "en": "Mature semiconductor fabs",
+        "fr": "Fonderies de semi-conducteurs éprouvées"
+      },
+      "generated": false,
+      "requires": [
+        "digital.chip_design",
+        "industry.process_automation"
+      ],
+      "unlocks": [
+        "digital.advanced_lithography",
+        "transport_aerospace.digital_avionics",
+        "transport_aerospace.electric_mobility",
+        "military.mbt.g5",
+        "military.ifv.g5",
+        "military.arty.g5",
+        "military.satellite.g5",
+        "defense_air_strategic.cruise_missiles",
+        "space.earth_observation",
+        "electronics.wide_bandgap_semiconductors",
+        "computing_data.exascale_computing",
+        "telecom_cyber.five_g_networks"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Semiconductors, Electronic components"
+      ]
+    },
+    {
+      "id": "digital.advanced_lithography",
+      "domain": "electronics",
+      "tier": 3,
+      "cost": 380,
+      "name": {
+        "en": "Advanced lithography",
+        "fr": "Lithographie avancée"
+      },
+      "generated": false,
+      "requires": [
+        "digital.mature_fabs",
+        "industry.flexible_manufacturing",
+        "extraction_materials.advanced_ceramics"
+      ],
+      "unlocks": [
+        "extraction_materials.functional_nanomaterials",
+        "digital.autonomous_agents",
+        "digital.quantum_sensing",
+        "electronics.photonic_integrated_circuits"
+      ],
+      "effects": [
+        "Maximum capacity +36%: Semiconductors"
+      ]
+    },
+    {
+      "id": "digital.systemic_cybersecurity",
+      "domain": "telecom_cyber",
+      "tier": 2,
+      "cost": 170,
+      "name": {
+        "en": "Systemic cybersecurity",
+        "fr": "Cybersécurité systémique"
+      },
+      "generated": false,
+      "requires": [
+        "digital.cloud_computing"
+      ],
+      "unlocks": [
+        "military.sam.g5",
+        "defense_air_strategic.nuclear_command",
+        "telecom_cyber.post_quantum_cryptography",
+        "public_systems.digital_democracy"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Software & digital, Telecommunications, Banking, Insurance, Business services"
+      ]
+    },
+    {
+      "id": "digital.machine_learning",
+      "domain": "ai_robotics",
+      "tier": 2,
+      "cost": 205,
+      "name": {
+        "en": "Machine learning",
+        "fr": "Apprentissage automatique"
+      },
+      "generated": false,
+      "requires": [
+        "digital.cloud_computing",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "digital.autonomous_agents",
+        "health_biotech.precision_medicine",
+        "space.lunar_robotics",
+        "ai_robotics.reinforcement_learning",
+        "ai_robotics.foundation_models"
+      ],
+      "effects": [
+        "Labor productivity +24%: Software & digital, R&D, Business services"
+      ]
+    },
+    {
+      "id": "digital.autonomous_agents",
+      "domain": "ai_robotics",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Autonomous agents",
+        "fr": "Agents autonomes"
+      },
+      "generated": false,
+      "requires": [
+        "digital.machine_learning",
+        "digital.advanced_lithography"
+      ],
+      "unlocks": [
+        "industry.autonomous_factories",
+        "energy.fusion_dt",
+        "digital.fault_tolerant_quantum",
+        "health_biotech.synthetic_biology",
+        "transport_aerospace.autonomous_logistics",
+        "military.mbt.g6",
+        "military.ifv.g6",
+        "military.arty.g6",
+        "military.fighter.g6",
+        "military.bomber.g6",
+        "military.attackHeli.g6",
+        "military.drone.g6",
+        "military.corvette.g6",
+        "military.destroyer.g6",
+        "military.amphib.g6",
+        "military.sub.g6",
+        "military.carrier.g6",
+        "ai_robotics.self_improving_ai",
+        "strategic_technologies.autonomous_deterrence"
+      ],
+      "effects": [
+        "Labor productivity +33%: Software & digital, Business services, Transport & logistics"
+      ]
+    },
+    {
+      "id": "digital.quantum_sensing",
+      "domain": "electronics",
+      "tier": 3,
+      "cost": 410,
+      "name": {
+        "en": "Quantum sensors",
+        "fr": "Capteurs quantiques"
+      },
+      "generated": false,
+      "requires": [
+        "digital.advanced_lithography",
+        "extraction_materials.functional_nanomaterials"
+      ],
+      "unlocks": [
+        "digital.fault_tolerant_quantum",
+        "military.corvette.g5",
+        "military.destroyer.g5",
+        "military.amphib.g5",
+        "military.satellite.g6",
+        "telecom_cyber.quantum_communications"
+      ],
+      "effects": [
+        "Maximum capacity +24%: R&D, Medical devices, Military electronics"
+      ]
+    },
+    {
+      "id": "digital.fault_tolerant_quantum",
+      "domain": "computing_data",
+      "tier": 3,
+      "cost": 650,
+      "name": {
+        "en": "Fault-tolerant quantum computing",
+        "fr": "Calcul quantique tolérant aux fautes"
+      },
+      "generated": false,
+      "requires": [
+        "digital.quantum_sensing",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [
+        "health_biotech.senescence_therapies"
+      ],
+      "effects": [
+        "Maximum capacity +36%: R&D, Software & digital"
+      ]
+    },
+    {
+      "id": "health_biotech.sanitation",
+      "domain": "food_water",
+      "tier": 0,
+      "cost": 38,
+      "name": {
+        "en": "Sanitation",
+        "fr": "Assainissement"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +12%: Water & sanitation, Health & social care"
+      ]
+    },
+    {
+      "id": "health_biotech.generic_medicines",
+      "domain": "health",
+      "tier": 0,
+      "cost": 52,
+      "name": {
+        "en": "Generic medicines",
+        "fr": "Médicaments génériques"
+      },
+      "generated": false,
+      "requires": [
+        "industry.standardized_production"
+      ],
+      "unlocks": [
+        "health_biotech.vaccination_cold_chain",
+        "health.antibiotics"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Pharmaceuticals, Health & social care"
+      ]
+    },
+    {
+      "id": "health_biotech.vaccination_cold_chain",
+      "domain": "health",
+      "tier": 1,
+      "cost": 78,
+      "name": {
+        "en": "Vaccination and cold chain",
+        "fr": "Vaccination et chaîne du froid"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.generic_medicines",
+        "agriculture.cold_chain"
+      ],
+      "unlocks": [
+        "health.epidemiological_surveillance"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Pharmaceuticals, Health & social care"
+      ]
+    },
+    {
+      "id": "health_biotech.medical_imaging",
+      "domain": "health",
+      "tier": 1,
+      "cost": 105,
+      "name": {
+        "en": "Medical imaging",
+        "fr": "Imagerie médicale"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "health_biotech.molecular_diagnostics",
+        "space.crewed_operations",
+        "health.intensive_care"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Medical devices, Health & social care"
+      ]
+    },
+    {
+      "id": "health_biotech.molecular_diagnostics",
+      "domain": "health",
+      "tier": 1,
+      "cost": 118,
+      "name": {
+        "en": "Molecular diagnostics",
+        "fr": "Diagnostic moléculaire"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.medical_imaging"
+      ],
+      "unlocks": [
+        "health_biotech.genomics",
+        "biotech.recombinant_biologics"
+      ],
+      "effects": [
+        "Labor productivity +15%: Health & social care, R&D"
+      ]
+    },
+    {
+      "id": "health_biotech.genomics",
+      "domain": "biotech",
+      "tier": 2,
+      "cost": 175,
+      "name": {
+        "en": "Genomics",
+        "fr": "Génomique"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.molecular_diagnostics",
+        "digital.cloud_computing"
+      ],
+      "unlocks": [
+        "agriculture.genomic_selection",
+        "health_biotech.bioproduction_mrna",
+        "health_biotech.precision_medicine",
+        "biotech.cell_therapies"
+      ],
+      "effects": [
+        "Maximum capacity +18%: R&D, Pharmaceuticals"
+      ]
+    },
+    {
+      "id": "health_biotech.bioproduction_mrna",
+      "domain": "biotech",
+      "tier": 2,
+      "cost": 195,
+      "name": {
+        "en": "Bioproduction and messenger RNA",
+        "fr": "Bioproduction et ARN messager"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.genomics",
+        "industry.process_automation"
+      ],
+      "unlocks": [
+        "health_biotech.gene_editing",
+        "space.closed_loop_life_support"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Pharmaceuticals"
+      ]
+    },
+    {
+      "id": "health_biotech.precision_medicine",
+      "domain": "biotech",
+      "tier": 2,
+      "cost": 225,
+      "name": {
+        "en": "Precision medicine",
+        "fr": "Médecine de précision"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.genomics",
+        "digital.machine_learning"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +21%: Health & social care, Pharmaceuticals"
+      ]
+    },
+    {
+      "id": "health_biotech.gene_editing",
+      "domain": "biotech",
+      "tier": 3,
+      "cost": 340,
+      "name": {
+        "en": "Gene editing",
+        "fr": "Édition génétique"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.bioproduction_mrna"
+      ],
+      "unlocks": [
+        "agriculture.gene_edited_crops",
+        "health_biotech.synthetic_biology",
+        "biotech.xenotransplantation"
+      ],
+      "effects": [
+        "Maximum capacity +27%: Pharmaceuticals, R&D"
+      ]
+    },
+    {
+      "id": "health_biotech.synthetic_biology",
+      "domain": "biotech",
+      "tier": 3,
+      "cost": 390,
+      "name": {
+        "en": "Synthetic biology",
+        "fr": "Biologie synthétique"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.gene_editing",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [
+        "agriculture.cellular_proteins",
+        "health_biotech.cultivated_organs",
+        "computing_data.biological_computing"
+      ],
+      "effects": [
+        "Maximum capacity +27%: Specialty chemicals, Pharmaceuticals, Processed food"
+      ]
+    },
+    {
+      "id": "health_biotech.cultivated_organs",
+      "domain": "biotech",
+      "tier": 3,
+      "cost": 480,
+      "name": {
+        "en": "Cultivated organs",
+        "fr": "Organes cultivés"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.synthetic_biology",
+        "industry.additive_manufacturing"
+      ],
+      "unlocks": [
+        "health_biotech.senescence_therapies"
+      ],
+      "effects": [
+        "Maximum capacity +30%: Medical devices, Health & social care"
+      ]
+    },
+    {
+      "id": "health_biotech.senescence_therapies",
+      "domain": "biotech",
+      "tier": 3,
+      "cost": 590,
+      "name": {
+        "en": "Senescence therapies",
+        "fr": "Thérapies de la sénescence"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.cultivated_organs",
+        "digital.fault_tolerant_quantum"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +36%: Pharmaceuticals, Health & social care"
+      ]
+    },
+    {
+      "id": "transport_aerospace.road_logistics",
+      "domain": "transport_logistics",
+      "tier": 0,
+      "cost": 42,
+      "name": {
+        "en": "Road logistics",
+        "fr": "Logistique routière"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "transport_aerospace.intermodal_freight"
+      ],
+      "effects": [
+        "Labor productivity +12%: Transport & logistics, Wholesale trade, Retail trade"
+      ]
+    },
+    {
+      "id": "transport_aerospace.intermodal_freight",
+      "domain": "transport_logistics",
+      "tier": 0,
+      "cost": 55,
+      "name": {
+        "en": "Intermodal freight",
+        "fr": "Fret intermodal"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.road_logistics"
+      ],
+      "unlocks": [
+        "transport_aerospace.electrified_rail",
+        "transport_aerospace.efficient_shipbuilding"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Public transit, Sea transport (passengers), Transport & logistics, Wholesale trade"
+      ]
+    },
+    {
+      "id": "transport_aerospace.electrified_rail",
+      "domain": "transport_logistics",
+      "tier": 1,
+      "cost": 88,
+      "name": {
+        "en": "Electrified rail",
+        "fr": "Rail électrifié"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.intermodal_freight",
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "transport_aerospace.high_speed_rail"
+      ],
+      "effects": [
+        "Labor productivity +18%: Public transit"
+      ]
+    },
+    {
+      "id": "transport_aerospace.high_speed_rail",
+      "domain": "transport_logistics",
+      "tier": 2,
+      "cost": 175,
+      "name": {
+        "en": "High-speed rail",
+        "fr": "Train à grande vitesse"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.electrified_rail",
+        "industry.quality_metrology"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +18%: Public transit, Construction (buildings & infrastructure)"
+      ]
+    },
+    {
+      "id": "transport_aerospace.efficient_shipbuilding",
+      "domain": "transport_logistics",
+      "tier": 1,
+      "cost": 110,
+      "name": {
+        "en": "Efficient shipbuilding",
+        "fr": "Construction navale efficiente"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.intermodal_freight",
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [
+        "military.corvette.g4",
+        "military.destroyer.g4",
+        "military.amphib.g4",
+        "military.sub.g4",
+        "military.carrier.g4",
+        "defense_land_naval.naval_nuclear_propulsion",
+        "energy.offshore_wind"
+      ],
+      "effects": [
+        "Labor productivity +21%: Civilian ships, Sea transport (passengers)"
+      ]
+    },
+    {
+      "id": "transport_aerospace.civil_jet_airframe",
+      "domain": "transport_logistics",
+      "tier": 1,
+      "cost": 135,
+      "name": {
+        "en": "Civil jet airframes",
+        "fr": "Cellules d'avions civils à réaction"
+      },
+      "generated": false,
+      "requires": [
+        "industry.cnc_machine_tools",
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "transport_aerospace.modern_turbofans",
+        "transport_aerospace.digital_avionics",
+        "defense_air_strategic.military_propulsion"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Aerospace & defense, Aerospace components"
+      ]
+    },
+    {
+      "id": "transport_aerospace.modern_turbofans",
+      "domain": "transport_logistics",
+      "tier": 2,
+      "cost": 205,
+      "name": {
+        "en": "Modern turbofans",
+        "fr": "Turboréacteurs modernes"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.civil_jet_airframe",
+        "extraction_materials.superalloys"
+      ],
+      "unlocks": [
+        "transport_aerospace.composite_airframes"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Aerospace & defense, Aerospace components, Air transport"
+      ]
+    },
+    {
+      "id": "transport_aerospace.digital_avionics",
+      "domain": "transport_logistics",
+      "tier": 2,
+      "cost": 185,
+      "name": {
+        "en": "Digital avionics",
+        "fr": "Avionique numérique"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.civil_jet_airframe",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "military.fighter.g4",
+        "military.bomber.g4",
+        "military.attackHeli.g4",
+        "military.drone.g4"
+      ],
+      "effects": [
+        "Labor productivity +21%: Aerospace & defense, Air transport"
+      ]
+    },
+    {
+      "id": "transport_aerospace.composite_airframes",
+      "domain": "transport_logistics",
+      "tier": 2,
+      "cost": 225,
+      "name": {
+        "en": "Composite airframes",
+        "fr": "Cellules aéronautiques composites"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.modern_turbofans",
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "transport_aerospace.low_carbon_aviation"
+      ],
+      "effects": [
+        "Maximum capacity +27%: Aerospace & defense, Aerospace components"
+      ]
+    },
+    {
+      "id": "transport_aerospace.electric_mobility",
+      "domain": "transport_logistics",
+      "tier": 2,
+      "cost": 180,
+      "name": {
+        "en": "Electric mobility",
+        "fr": "Mobilité électrique"
+      },
+      "generated": false,
+      "requires": [
+        "energy.grid_storage",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "transport_aerospace.autonomous_logistics",
+        "grid_storage.vehicle_to_grid"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Automobiles, Batteries"
+      ]
+    },
+    {
+      "id": "transport_aerospace.autonomous_logistics",
+      "domain": "transport_logistics",
+      "tier": 3,
+      "cost": 350,
+      "name": {
+        "en": "Autonomous logistics",
+        "fr": "Logistique autonome"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.electric_mobility",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +33%: Transport & logistics, Public transit, Sea transport (passengers)"
+      ]
+    },
+    {
+      "id": "transport_aerospace.low_carbon_aviation",
+      "domain": "transport_logistics",
+      "tier": 3,
+      "cost": 430,
+      "name": {
+        "en": "Low-carbon aviation",
+        "fr": "Aviation bas carbone"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.composite_airframes",
+        "energy.hydrogen_synfuels"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +30%: Aerospace & defense, Air transport, Hydrogen"
+      ]
+    },
+    {
+      "id": "military.mbt.g3",
+      "domain": "defense_conventional",
+      "tier": 0,
+      "cost": 60,
+      "name": {
+        "en": "Main battle tanks · Generation 3",
+        "fr": "Chars de combat · Génération 3"
+      },
+      "generated": true,
+      "requires": [
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [
+        "military.mbt.g4"
+      ],
+      "effects": [
+        "Unlocks equipment model: mbt generation 3"
+      ]
+    },
+    {
+      "id": "military.mbt.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Main battle tanks · Generation 4",
+        "fr": "Chars de combat · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "military.mbt.g3",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "military.mbt.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: mbt generation 4"
+      ]
+    },
+    {
+      "id": "military.mbt.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Main battle tanks · Generation 5",
+        "fr": "Chars de combat · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.mbt.g4",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "military.mbt.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: mbt generation 5"
+      ]
+    },
+    {
+      "id": "military.mbt.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Main battle tanks · Generation 6",
+        "fr": "Chars de combat · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.mbt.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: mbt generation 6"
+      ]
+    },
+    {
+      "id": "military.ifv.g3",
+      "domain": "defense_conventional",
+      "tier": 0,
+      "cost": 60,
+      "name": {
+        "en": "Armored fighting vehicles · Generation 3",
+        "fr": "Blindés de combat · Génération 3"
+      },
+      "generated": true,
+      "requires": [
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [
+        "military.ifv.g4"
+      ],
+      "effects": [
+        "Unlocks equipment model: ifv generation 3"
+      ]
+    },
+    {
+      "id": "military.ifv.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Armored fighting vehicles · Generation 4",
+        "fr": "Blindés de combat · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "military.ifv.g3",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "military.ifv.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: ifv generation 4"
+      ]
+    },
+    {
+      "id": "military.ifv.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Armored fighting vehicles · Generation 5",
+        "fr": "Blindés de combat · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.ifv.g4",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "military.ifv.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: ifv generation 5"
+      ]
+    },
+    {
+      "id": "military.ifv.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Armored fighting vehicles · Generation 6",
+        "fr": "Blindés de combat · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.ifv.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: ifv generation 6"
+      ]
+    },
+    {
+      "id": "military.arty.g3",
+      "domain": "defense_conventional",
+      "tier": 0,
+      "cost": 60,
+      "name": {
+        "en": "Artillery & rocket launchers · Generation 3",
+        "fr": "Artillerie & lance-roquettes · Génération 3"
+      },
+      "generated": true,
+      "requires": [
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [
+        "military.arty.g4"
+      ],
+      "effects": [
+        "Unlocks equipment model: arty generation 3"
+      ]
+    },
+    {
+      "id": "military.arty.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Artillery & rocket launchers · Generation 4",
+        "fr": "Artillerie & lance-roquettes · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "military.arty.g3",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "military.arty.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: arty generation 4"
+      ]
+    },
+    {
+      "id": "military.arty.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Artillery & rocket launchers · Generation 5",
+        "fr": "Artillerie & lance-roquettes · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.arty.g4",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "military.arty.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: arty generation 5"
+      ]
+    },
+    {
+      "id": "military.arty.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Artillery & rocket launchers · Generation 6",
+        "fr": "Artillerie & lance-roquettes · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.arty.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: arty generation 6"
+      ]
+    },
+    {
+      "id": "military.fighter.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Fighter aircraft · Generation 4",
+        "fr": "Avions de chasse · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.digital_avionics"
+      ],
+      "unlocks": [
+        "military.fighter.g5",
+        "military.carrier.g4",
+        "military.carrier.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: fighter generation 4"
+      ]
+    },
+    {
+      "id": "military.fighter.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Fighter aircraft · Generation 5",
+        "fr": "Avions de chasse · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.fighter.g4",
+        "defense_air_strategic.low_observable"
+      ],
+      "unlocks": [
+        "military.fighter.g6",
+        "military.carrier.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: fighter generation 5"
+      ]
+    },
+    {
+      "id": "military.fighter.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Fighter aircraft · Generation 6",
+        "fr": "Avions de chasse · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.fighter.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: fighter generation 6"
+      ]
+    },
+    {
+      "id": "military.bomber.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Bombers & heavy strike · Generation 4",
+        "fr": "Bombardiers & frappe lourde · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.digital_avionics"
+      ],
+      "unlocks": [
+        "military.bomber.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: bomber generation 4"
+      ]
+    },
+    {
+      "id": "military.bomber.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Bombers & heavy strike · Generation 5",
+        "fr": "Bombardiers & frappe lourde · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.bomber.g4",
+        "defense_air_strategic.low_observable"
+      ],
+      "unlocks": [
+        "military.bomber.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: bomber generation 5"
+      ]
+    },
+    {
+      "id": "military.bomber.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Bombers & heavy strike · Generation 6",
+        "fr": "Bombardiers & frappe lourde · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.bomber.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: bomber generation 6"
+      ]
+    },
+    {
+      "id": "military.attackHeli.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Attack helicopters · Generation 4",
+        "fr": "Hélicoptères d'attaque · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.digital_avionics"
+      ],
+      "unlocks": [
+        "military.attackHeli.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: attackHeli generation 4"
+      ]
+    },
+    {
+      "id": "military.attackHeli.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Attack helicopters · Generation 5",
+        "fr": "Hélicoptères d'attaque · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.attackHeli.g4",
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "military.attackHeli.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: attackHeli generation 5"
+      ]
+    },
+    {
+      "id": "military.attackHeli.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Attack helicopters · Generation 6",
+        "fr": "Hélicoptères d'attaque · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.attackHeli.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: attackHeli generation 6"
+      ]
+    },
+    {
+      "id": "military.drone.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Combat drones · Generation 4",
+        "fr": "Drones de combat · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.digital_avionics"
+      ],
+      "unlocks": [
+        "military.drone.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: drone generation 4"
+      ]
+    },
+    {
+      "id": "military.drone.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Combat drones · Generation 5",
+        "fr": "Drones de combat · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.drone.g4",
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "military.drone.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: drone generation 5"
+      ]
+    },
+    {
+      "id": "military.drone.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Combat drones · Generation 6",
+        "fr": "Drones de combat · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.drone.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: drone generation 6"
+      ]
+    },
+    {
+      "id": "military.corvette.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Corvettes & patrol craft · Generation 4",
+        "fr": "Corvettes & patrouilleurs · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.efficient_shipbuilding"
+      ],
+      "unlocks": [
+        "military.corvette.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: corvette generation 4"
+      ]
+    },
+    {
+      "id": "military.corvette.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Corvettes & patrol craft · Generation 5",
+        "fr": "Corvettes & patrouilleurs · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.corvette.g4",
+        "digital.quantum_sensing"
+      ],
+      "unlocks": [
+        "military.corvette.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: corvette generation 5"
+      ]
+    },
+    {
+      "id": "military.corvette.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Corvettes & patrol craft · Generation 6",
+        "fr": "Corvettes & patrouilleurs · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.corvette.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: corvette generation 6"
+      ]
+    },
+    {
+      "id": "military.destroyer.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Destroyers & frigates · Generation 4",
+        "fr": "Destroyers & frégates · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.efficient_shipbuilding"
+      ],
+      "unlocks": [
+        "military.destroyer.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: destroyer generation 4"
+      ]
+    },
+    {
+      "id": "military.destroyer.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Destroyers & frigates · Generation 5",
+        "fr": "Destroyers & frégates · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.destroyer.g4",
+        "digital.quantum_sensing"
+      ],
+      "unlocks": [
+        "military.destroyer.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: destroyer generation 5"
+      ]
+    },
+    {
+      "id": "military.destroyer.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Destroyers & frigates · Generation 6",
+        "fr": "Destroyers & frégates · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.destroyer.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: destroyer generation 6"
+      ]
+    },
+    {
+      "id": "military.amphib.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Amphibious ships · Generation 4",
+        "fr": "Navires amphibies · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.efficient_shipbuilding"
+      ],
+      "unlocks": [
+        "military.amphib.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: amphib generation 4"
+      ]
+    },
+    {
+      "id": "military.amphib.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Amphibious ships · Generation 5",
+        "fr": "Navires amphibies · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.amphib.g4",
+        "digital.quantum_sensing"
+      ],
+      "unlocks": [
+        "military.amphib.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: amphib generation 5"
+      ]
+    },
+    {
+      "id": "military.amphib.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Amphibious ships · Generation 6",
+        "fr": "Navires amphibies · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.amphib.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: amphib generation 6"
+      ]
+    },
+    {
+      "id": "military.sub.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Submarines · Generation 4",
+        "fr": "Sous-marins · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.efficient_shipbuilding"
+      ],
+      "unlocks": [
+        "military.sub.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: sub generation 4"
+      ]
+    },
+    {
+      "id": "military.sub.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Submarines · Generation 5",
+        "fr": "Sous-marins · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.sub.g4",
+        "defense_land_naval.naval_nuclear_propulsion"
+      ],
+      "unlocks": [
+        "military.sub.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: sub generation 5"
+      ]
+    },
+    {
+      "id": "military.sub.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Submarines · Generation 6",
+        "fr": "Sous-marins · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.sub.g5",
+        "digital.autonomous_agents"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: sub generation 6"
+      ]
+    },
+    {
+      "id": "military.carrier.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Aircraft carriers · Generation 4",
+        "fr": "Porte-aéronefs · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "transport_aerospace.efficient_shipbuilding",
+        "military.fighter.g4"
+      ],
+      "unlocks": [
+        "military.carrier.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: carrier generation 4"
+      ]
+    },
+    {
+      "id": "military.carrier.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Aircraft carriers · Generation 5",
+        "fr": "Porte-aéronefs · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.carrier.g4",
+        "defense_land_naval.naval_nuclear_propulsion",
+        "military.fighter.g4"
+      ],
+      "unlocks": [
+        "military.carrier.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: carrier generation 5"
+      ]
+    },
+    {
+      "id": "military.carrier.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Aircraft carriers · Generation 6",
+        "fr": "Porte-aéronefs · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.carrier.g5",
+        "digital.autonomous_agents",
+        "military.fighter.g5"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: carrier generation 6"
+      ]
+    },
+    {
+      "id": "military.missile.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Ballistic & cruise missiles · Generation 4",
+        "fr": "Missiles balistiques & croisière · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "defense_air_strategic.cruise_missiles"
+      ],
+      "unlocks": [
+        "military.missile.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: missile generation 4"
+      ]
+    },
+    {
+      "id": "military.missile.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Ballistic & cruise missiles · Generation 5",
+        "fr": "Missiles balistiques & croisière · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.missile.g4",
+        "defense_air_strategic.ballistic_reentry"
+      ],
+      "unlocks": [
+        "military.missile.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: missile generation 5"
+      ]
+    },
+    {
+      "id": "military.missile.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Ballistic & cruise missiles · Generation 6",
+        "fr": "Missiles balistiques & croisière · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.missile.g5",
+        "extraction_materials.advanced_ceramics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: missile generation 6"
+      ]
+    },
+    {
+      "id": "military.launcher.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 80,
+      "name": {
+        "en": "Missile launchers · Generation 4",
+        "fr": "Lanceurs de missiles · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "defense_air_strategic.cruise_missiles"
+      ],
+      "unlocks": [
+        "military.launcher.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: launcher generation 4"
+      ]
+    },
+    {
+      "id": "military.launcher.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 140,
+      "name": {
+        "en": "Missile launchers · Generation 5",
+        "fr": "Lanceurs de missiles · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.launcher.g4",
+        "defense_air_strategic.ballistic_reentry"
+      ],
+      "unlocks": [
+        "military.launcher.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: launcher generation 5"
+      ]
+    },
+    {
+      "id": "military.launcher.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 240,
+      "name": {
+        "en": "Missile launchers · Generation 6",
+        "fr": "Lanceurs de missiles · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.launcher.g5",
+        "extraction_materials.advanced_ceramics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: launcher generation 6"
+      ]
+    },
+    {
+      "id": "military.sam.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Long-range air defense · Generation 4",
+        "fr": "Défense sol-air longue portée · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "military.sam.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: sam generation 4"
+      ]
+    },
+    {
+      "id": "military.sam.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Long-range air defense · Generation 5",
+        "fr": "Défense sol-air longue portée · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.sam.g4",
+        "digital.systemic_cybersecurity"
+      ],
+      "unlocks": [
+        "military.sam.g6"
+      ],
+      "effects": [
+        "Unlocks equipment model: sam generation 5"
+      ]
+    },
+    {
+      "id": "military.sam.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Long-range air defense · Generation 6",
+        "fr": "Défense sol-air longue portée · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.sam.g5",
+        "electronics.photonic_integrated_circuits",
+        "energy.advanced_fission_smr"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: sam generation 6"
+      ]
+    },
+    {
+      "id": "military.satellite.g4",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 120,
+      "name": {
+        "en": "Military satellites · Generation 4",
+        "fr": "Satellites militaires · Génération 4"
+      },
+      "generated": true,
+      "requires": [
+        "space.earth_observation"
+      ],
+      "unlocks": [
+        "military.satellite.g5"
+      ],
+      "effects": [
+        "Unlocks equipment model: satellite generation 4"
+      ]
+    },
+    {
+      "id": "military.satellite.g5",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 200,
+      "name": {
+        "en": "Military satellites · Generation 5",
+        "fr": "Satellites militaires · Génération 5"
+      },
+      "generated": true,
+      "requires": [
+        "military.satellite.g4",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "military.satellite.g6",
+        "strategic_technologies.autonomous_deterrence"
+      ],
+      "effects": [
+        "Unlocks equipment model: satellite generation 5"
+      ]
+    },
+    {
+      "id": "military.satellite.g6",
+      "domain": "defense_conventional",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Military satellites · Generation 6",
+        "fr": "Satellites militaires · Génération 6"
+      },
+      "generated": true,
+      "requires": [
+        "military.satellite.g5",
+        "digital.quantum_sensing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks equipment model: satellite generation 6"
+      ]
+    },
+    {
+      "id": "defense_land_naval.naval_nuclear_propulsion",
+      "domain": "strategic_technologies",
+      "tier": 2,
+      "cost": 260,
+      "name": {
+        "en": "Naval nuclear propulsion",
+        "fr": "Propulsion nucléaire navale"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.efficient_shipbuilding",
+        "energy.fission_gen23"
+      ],
+      "unlocks": [
+        "military.sub.g5",
+        "military.carrier.g5"
+      ],
+      "effects": [
+        "Unlocks capability: military:naval_nuclear_propulsion"
+      ]
+    },
+    {
+      "id": "defense_air_strategic.military_propulsion",
+      "domain": "defense_conventional",
+      "tier": 0,
+      "cost": 68,
+      "name": {
+        "en": "Military aircraft propulsion",
+        "fr": "Propulsion aéronautique militaire"
+      },
+      "generated": false,
+      "requires": [
+        "transport_aerospace.civil_jet_airframe"
+      ],
+      "unlocks": [
+        "defense_air_strategic.low_observable",
+        "defense_air_strategic.cruise_missiles",
+        "space.orbital_launch",
+        "military.industry.military_aircraft"
+      ],
+      "effects": [
+        "Unlocks capability: military:jet_propulsion"
+      ]
+    },
+    {
+      "id": "defense_air_strategic.low_observable",
+      "domain": "strategic_technologies",
+      "tier": 2,
+      "cost": 240,
+      "name": {
+        "en": "Stealth",
+        "fr": "Furtivité"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.military_propulsion",
+        "extraction_materials.light_alloys_composites"
+      ],
+      "unlocks": [
+        "military.fighter.g5",
+        "military.bomber.g5"
+      ],
+      "effects": [
+        "Unlocks capability: military:stealth"
+      ]
+    },
+    {
+      "id": "defense_air_strategic.cruise_missiles",
+      "domain": "strategic_technologies",
+      "tier": 2,
+      "cost": 190,
+      "name": {
+        "en": "Cruise missiles",
+        "fr": "Missiles de croisière"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.military_propulsion",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "military.missile.g4",
+        "military.launcher.g4",
+        "defense_air_strategic.ballistic_reentry"
+      ],
+      "effects": [
+        "Unlocks capability: military:cruise_missiles"
+      ]
+    },
+    {
+      "id": "defense_air_strategic.ballistic_reentry",
+      "domain": "strategic_technologies",
+      "tier": 2,
+      "cost": 245,
+      "name": {
+        "en": "Ballistic re-entry",
+        "fr": "Rentrée balistique"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.cruise_missiles",
+        "space.orbital_launch"
+      ],
+      "unlocks": [
+        "military.missile.g5",
+        "military.launcher.g5",
+        "defense_air_strategic.nuclear_command",
+        "strategic_technologies.weapon_design"
+      ],
+      "effects": [
+        "Unlocks capability: military:ballistic_reentry"
+      ]
+    },
+    {
+      "id": "defense_air_strategic.nuclear_command",
+      "domain": "strategic_technologies",
+      "tier": 3,
+      "cost": 460,
+      "name": {
+        "en": "Resilient nuclear command",
+        "fr": "Commandement nucléaire résilient"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.ballistic_reentry",
+        "energy.fission_gen23",
+        "digital.systemic_cybersecurity"
+      ],
+      "unlocks": [
+        "strategic_technologies.autonomous_deterrence"
+      ],
+      "effects": [
+        "Unlocks capability: nuclear:resilient_command"
+      ]
+    },
+    {
+      "id": "space.orbital_launch",
+      "domain": "space",
+      "tier": 0,
+      "cost": 110,
+      "name": {
+        "en": "Orbital launch",
+        "fr": "Lancement orbital"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.military_propulsion"
+      ],
+      "unlocks": [
+        "defense_air_strategic.ballistic_reentry",
+        "space.reusable_launchers",
+        "space.earth_observation",
+        "space.crewed_operations",
+        "telecom_cyber.satellite_communications"
+      ],
+      "effects": [
+        "Unlocks capability: space:orbital_systems"
+      ]
+    },
+    {
+      "id": "space.reusable_launchers",
+      "domain": "space",
+      "tier": 2,
+      "cost": 240,
+      "name": {
+        "en": "Reusable launch vehicles",
+        "fr": "Lanceurs réutilisables"
+      },
+      "generated": false,
+      "requires": [
+        "space.orbital_launch",
+        "industry.digital_twins"
+      ],
+      "unlocks": [
+        "space.cislunar_heavy_cargo"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Aerospace components, Aerospace & defense"
+      ]
+    },
+    {
+      "id": "space.earth_observation",
+      "domain": "space",
+      "tier": 1,
+      "cost": 140,
+      "name": {
+        "en": "Earth observation",
+        "fr": "Observation de la Terre"
+      },
+      "generated": false,
+      "requires": [
+        "space.orbital_launch",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "agriculture.precision_farming",
+        "military.satellite.g4",
+        "space.lunar_robotics",
+        "public_systems.geospatial_land_registry",
+        "climate_environment.solar_radiation_management",
+        "strategic_technologies.early_warning_networks"
+      ],
+      "effects": [
+        "Maximum capacity +12%: R&D, Telecommunications"
+      ]
+    },
+    {
+      "id": "space.lunar_robotics",
+      "domain": "space",
+      "tier": 1,
+      "cost": 180,
+      "name": {
+        "en": "Lunar robotics",
+        "fr": "Robotique lunaire"
+      },
+      "generated": false,
+      "requires": [
+        "space.earth_observation",
+        "digital.machine_learning"
+      ],
+      "unlocks": [
+        "space.cislunar_heavy_cargo",
+        "space.lunar_isru"
+      ],
+      "effects": [
+        "Unlocks capability: space:lunar_robotics"
+      ]
+    },
+    {
+      "id": "space.cislunar_heavy_cargo",
+      "domain": "space",
+      "tier": 2,
+      "cost": 285,
+      "name": {
+        "en": "Cislunar heavy cargo",
+        "fr": "Fret lourd cislunaire"
+      },
+      "generated": false,
+      "requires": [
+        "space.reusable_launchers",
+        "space.lunar_robotics"
+      ],
+      "unlocks": [
+        "space.lunar_isru",
+        "space.interplanetary_logistics"
+      ],
+      "effects": [
+        "Unlocks capability: space:lunar_heavy_cargo"
+      ]
+    },
+    {
+      "id": "space.crewed_operations",
+      "domain": "space",
+      "tier": 2,
+      "cost": 275,
+      "name": {
+        "en": "Crewed space operations",
+        "fr": "Opérations spatiales habitées"
+      },
+      "generated": false,
+      "requires": [
+        "space.orbital_launch",
+        "health_biotech.medical_imaging"
+      ],
+      "unlocks": [
+        "space.closed_loop_life_support",
+        "space.radiation_protection"
+      ],
+      "effects": [
+        "Unlocks capability: space:crewed_lunar_ops"
+      ]
+    },
+    {
+      "id": "space.closed_loop_life_support",
+      "domain": "space",
+      "tier": 2,
+      "cost": 245,
+      "name": {
+        "en": "Closed-loop life support",
+        "fr": "Support-vie en boucle fermée"
+      },
+      "generated": false,
+      "requires": [
+        "space.crewed_operations",
+        "health_biotech.bioproduction_mrna"
+      ],
+      "unlocks": [
+        "space.interplanetary_logistics"
+      ],
+      "effects": [
+        "Unlocks capability: space:closed_loop_life_support",
+        "Maximum capacity +18%: R&D, Medical devices"
+      ]
+    },
+    {
+      "id": "space.radiation_protection",
+      "domain": "space",
+      "tier": 2,
+      "cost": 255,
+      "name": {
+        "en": "Radiation protection",
+        "fr": "Protection contre les radiations"
+      },
+      "generated": false,
+      "requires": [
+        "space.crewed_operations",
+        "extraction_materials.advanced_ceramics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +18%: Specialty chemicals, Medical devices"
+      ]
+    },
+    {
+      "id": "space.lunar_isru",
+      "domain": "space",
+      "tier": 3,
+      "cost": 360,
+      "name": {
+        "en": "Lunar resource utilization",
+        "fr": "Utilisation des ressources lunaires"
+      },
+      "generated": false,
+      "requires": [
+        "space.cislunar_heavy_cargo",
+        "space.lunar_robotics"
+      ],
+      "unlocks": [
+        "space.advanced_surface_power",
+        "space.helium3_cycle",
+        "space.mars_isru"
+      ],
+      "effects": [
+        "Unlocks capability: space:lunar_isru"
+      ]
+    },
+    {
+      "id": "space.advanced_surface_power",
+      "domain": "space",
+      "tier": 3,
+      "cost": 340,
+      "name": {
+        "en": "Advanced surface power",
+        "fr": "Énergie avancée de surface"
+      },
+      "generated": false,
+      "requires": [
+        "space.lunar_isru",
+        "energy.advanced_fission_smr"
+      ],
+      "unlocks": [
+        "space.helium3_cycle"
+      ],
+      "effects": [
+        "Unlocks capability: space:advanced_surface_power"
+      ]
+    },
+    {
+      "id": "space.helium3_cycle",
+      "domain": "space",
+      "tier": 3,
+      "cost": 470,
+      "name": {
+        "en": "Industrial helium-3 cycle",
+        "fr": "Cycle industriel de l'hélium-3"
+      },
+      "generated": false,
+      "requires": [
+        "space.lunar_isru",
+        "space.advanced_surface_power",
+        "extraction_materials.rare_earth_separation"
+      ],
+      "unlocks": [
+        "energy.fusion_helium3"
+      ],
+      "effects": [
+        "Unlocks capability: helium3_cycle"
+      ]
+    },
+    {
+      "id": "space.interplanetary_logistics",
+      "domain": "space",
+      "tier": 3,
+      "cost": 590,
+      "name": {
+        "en": "Interplanetary logistics",
+        "fr": "Logistique interplanétaire"
+      },
+      "generated": false,
+      "requires": [
+        "space.cislunar_heavy_cargo",
+        "space.closed_loop_life_support",
+        "energy.fusion_dt"
+      ],
+      "unlocks": [
+        "space.mars_isru"
+      ],
+      "effects": [
+        "Unlocks capability: space:interplanetary_logistics",
+        "Maximum capacity +30%: R&D, Aerospace components"
+      ]
+    },
+    {
+      "id": "space.mars_isru",
+      "domain": "space",
+      "tier": 3,
+      "cost": 420,
+      "name": {
+        "en": "Martian resource utilization",
+        "fr": "Utilisation des ressources martiennes"
+      },
+      "generated": false,
+      "requires": [
+        "space.interplanetary_logistics",
+        "space.lunar_isru"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: space:mars_isru"
+      ]
+    },
+    {
+      "id": "agriculture.synthetic_fertilizers",
+      "domain": "agriculture",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Synthetic fertilizers",
+        "fr": "Engrais synthétiques"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +12%: Wheat & grains, Rice, Maize, Roots & tubers"
+      ]
+    },
+    {
+      "id": "agriculture.water_efficient_irrigation",
+      "domain": "agriculture",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Water-efficient irrigation",
+        "fr": "Irrigation économe en eau"
+      },
+      "generated": false,
+      "requires": [
+        "agriculture.irrigation",
+        "food_water.smart_water_networks"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +21%: Wheat & grains, Rice, Fruits & vegetables"
+      ]
+    },
+    {
+      "id": "food_water.drinking_water_treatment",
+      "domain": "food_water",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Drinking water treatment",
+        "fr": "Traitement de l’eau potable"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "food_water.sewerage_networks",
+        "food_water.desalination"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Water & sanitation, Health & social care"
+      ]
+    },
+    {
+      "id": "food_water.sewerage_networks",
+      "domain": "food_water",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Sewerage networks",
+        "fr": "Réseaux d’assainissement"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.drinking_water_treatment"
+      ],
+      "unlocks": [
+        "food_water.wastewater_reuse",
+        "food_water.smart_water_networks",
+        "climate_environment.pollution_control"
+      ],
+      "effects": [
+        "Labor productivity +12%: Water & sanitation, Health & social care"
+      ]
+    },
+    {
+      "id": "food_water.food_safety",
+      "domain": "food_water",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Food safety",
+        "fr": "Sécurité sanitaire des aliments"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "food_water.industrial_food_processing"
+      ],
+      "effects": [
+        "Maximum capacity +9%: Processed food, Dairy products, Fish, Beverages, Tobacco"
+      ]
+    },
+    {
+      "id": "food_water.industrial_food_processing",
+      "domain": "food_water",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Industrial food processing",
+        "fr": "Transformation alimentaire industrielle"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.food_safety",
+        "industry.standardized_production"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +18%: Processed food, Beverages"
+      ]
+    },
+    {
+      "id": "food_water.desalination",
+      "domain": "food_water",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Desalination",
+        "fr": "Dessalement"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.drinking_water_treatment",
+        "energy.utility_renewables"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +27%: Water & sanitation"
+      ]
+    },
+    {
+      "id": "food_water.wastewater_reuse",
+      "domain": "food_water",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Wastewater reuse",
+        "fr": "Réutilisation des eaux usées"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.sewerage_networks",
+        "energy.smart_grid"
+      ],
+      "unlocks": [
+        "food_water.closed_loop_food_systems"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Water & sanitation, Fruits & vegetables"
+      ]
+    },
+    {
+      "id": "food_water.precision_fermentation",
+      "domain": "food_water",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Precision fermentation",
+        "fr": "Fermentation de précision"
+      },
+      "generated": false,
+      "requires": [
+        "biotech.fermentation_bioprocessing",
+        "industry.process_automation"
+      ],
+      "unlocks": [
+        "food_water.closed_loop_food_systems"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Processed food, Dairy products"
+      ]
+    },
+    {
+      "id": "food_water.smart_water_networks",
+      "domain": "food_water",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Smart water networks",
+        "fr": "Réseaux d’eau intelligents"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.sewerage_networks",
+        "digital.digital_identity_services"
+      ],
+      "unlocks": [
+        "agriculture.water_efficient_irrigation"
+      ],
+      "effects": [
+        "Labor productivity +24%: Water & sanitation"
+      ]
+    },
+    {
+      "id": "food_water.closed_loop_food_systems",
+      "domain": "food_water",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Closed-loop food systems",
+        "fr": "Systèmes alimentaires en boucle fermée"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.precision_fermentation",
+        "food_water.wastewater_reuse"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +42%: Processed food, Fruits & vegetables"
+      ]
+    },
+    {
+      "id": "health.primary_care_networks",
+      "domain": "health",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Primary care networks",
+        "fr": "Réseaux de soins primaires"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "health.sterile_surgery"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Health & social care"
+      ]
+    },
+    {
+      "id": "health.sterile_surgery",
+      "domain": "health",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Surgical asepsis",
+        "fr": "Asepsie chirurgicale"
+      },
+      "generated": false,
+      "requires": [
+        "health.primary_care_networks"
+      ],
+      "unlocks": [
+        "health.intensive_care",
+        "health.transplant_medicine"
+      ],
+      "effects": [
+        "Labor productivity +12%: Health & social care"
+      ]
+    },
+    {
+      "id": "health.antibiotics",
+      "domain": "health",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Antibiotics",
+        "fr": "Antibiotiques"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.generic_medicines"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Pharmaceuticals, Health & social care"
+      ]
+    },
+    {
+      "id": "health.intensive_care",
+      "domain": "health",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Intensive care",
+        "fr": "Soins intensifs"
+      },
+      "generated": false,
+      "requires": [
+        "health.sterile_surgery",
+        "health_biotech.medical_imaging"
+      ],
+      "unlocks": [
+        "health.transplant_medicine",
+        "health.robotic_surgery"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Health & social care, Medical devices"
+      ]
+    },
+    {
+      "id": "health.transplant_medicine",
+      "domain": "health",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Transplant medicine",
+        "fr": "Médecine de transplantation"
+      },
+      "generated": false,
+      "requires": [
+        "health.sterile_surgery",
+        "health.intensive_care"
+      ],
+      "unlocks": [
+        "health.regenerative_medicine"
+      ],
+      "effects": [
+        "Labor productivity +18%: Health & social care"
+      ]
+    },
+    {
+      "id": "health.epidemiological_surveillance",
+      "domain": "health",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Epidemiological surveillance",
+        "fr": "Surveillance épidémiologique"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.vaccination_cold_chain",
+        "computing_data.database_systems"
+      ],
+      "unlocks": [
+        "climate_environment.urban_air_quality"
+      ],
+      "effects": [
+        "Labor productivity +18%: Health & social care, Public administration"
+      ]
+    },
+    {
+      "id": "health.robotic_surgery",
+      "domain": "health",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Robotic surgery",
+        "fr": "Chirurgie robotique"
+      },
+      "generated": false,
+      "requires": [
+        "health.intensive_care",
+        "ai_robotics.computer_vision",
+        "industry.industrial_robotics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +27%: Health & social care"
+      ]
+    },
+    {
+      "id": "health.regenerative_medicine",
+      "domain": "health",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Regenerative medicine",
+        "fr": "Médecine régénérative"
+      },
+      "generated": false,
+      "requires": [
+        "health.transplant_medicine",
+        "biotech.cell_therapies"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +42%: Health & social care"
+      ]
+    },
+    {
+      "id": "biotech.fermentation_bioprocessing",
+      "domain": "biotech",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Fermentation bioprocessing",
+        "fr": "Bioproduction par fermentation"
+      },
+      "generated": false,
+      "requires": [
+        "industry.standardized_production"
+      ],
+      "unlocks": [
+        "food_water.precision_fermentation",
+        "biotech.recombinant_biologics"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Pharmaceuticals, Specialty chemicals"
+      ]
+    },
+    {
+      "id": "biotech.recombinant_biologics",
+      "domain": "biotech",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Recombinant biologics",
+        "fr": "Produits biologiques recombinants"
+      },
+      "generated": false,
+      "requires": [
+        "biotech.fermentation_bioprocessing",
+        "health_biotech.molecular_diagnostics"
+      ],
+      "unlocks": [
+        "biotech.monoclonal_antibodies"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Pharmaceuticals"
+      ]
+    },
+    {
+      "id": "biotech.monoclonal_antibodies",
+      "domain": "biotech",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Monoclonal antibodies",
+        "fr": "Anticorps monoclonaux"
+      },
+      "generated": false,
+      "requires": [
+        "biotech.recombinant_biologics"
+      ],
+      "unlocks": [
+        "biotech.cell_therapies"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Pharmaceuticals, Health & social care"
+      ]
+    },
+    {
+      "id": "biotech.cell_therapies",
+      "domain": "biotech",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Cell therapies",
+        "fr": "Thérapies cellulaires"
+      },
+      "generated": false,
+      "requires": [
+        "health_biotech.genomics",
+        "biotech.monoclonal_antibodies"
+      ],
+      "unlocks": [
+        "health.regenerative_medicine",
+        "biotech.xenotransplantation"
+      ],
+      "effects": [
+        "Maximum capacity +27%: Health & social care"
+      ]
+    },
+    {
+      "id": "biotech.xenotransplantation",
+      "domain": "biotech",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Xenotransplantation",
+        "fr": "Xénotransplantation"
+      },
+      "generated": false,
+      "requires": [
+        "biotech.cell_therapies",
+        "health_biotech.gene_editing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +42%: Health & social care"
+      ]
+    },
+    {
+      "id": "energy.geothermal_systems",
+      "domain": "energy",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Geothermal systems",
+        "fr": "Systèmes géothermiques"
+      },
+      "generated": false,
+      "requires": [
+        "extraction_materials.geophysical_prospecting"
+      ],
+      "unlocks": [
+        "energy.enhanced_geothermal"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Refined fuels, Industrial gases",
+        "Future power project design +6%: geothermal"
+      ]
+    },
+    {
+      "id": "energy.offshore_wind",
+      "domain": "energy",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Offshore wind",
+        "fr": "Éolien en mer"
+      },
+      "generated": false,
+      "requires": [
+        "energy.utility_renewables",
+        "transport_aerospace.efficient_shipbuilding"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +21%: Machinery & equipment, Electronic components"
+      ]
+    },
+    {
+      "id": "energy.enhanced_geothermal",
+      "domain": "energy",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Enhanced geothermal systems",
+        "fr": "Géothermie stimulée"
+      },
+      "generated": false,
+      "requires": [
+        "energy.geothermal_systems",
+        "extraction_materials.horizontal_fracturing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +36%: Refined fuels, Industrial gases",
+        "Future power project design +10%: geothermal"
+      ]
+    },
+    {
+      "id": "grid_storage.ac_transmission",
+      "domain": "grid_storage",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "AC transmission",
+        "fr": "Réseaux à courant alternatif"
+      },
+      "generated": false,
+      "requires": [
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "grid_storage.synchronous_control",
+        "grid_storage.pumped_hydro",
+        "grid_storage.microgrids"
+      ],
+      "effects": [
+        "Labor productivity +9%: Electronic components, Public administration"
+      ]
+    },
+    {
+      "id": "grid_storage.synchronous_control",
+      "domain": "grid_storage",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Synchronous grid control",
+        "fr": "Pilotage synchrone du réseau"
+      },
+      "generated": false,
+      "requires": [
+        "grid_storage.ac_transmission"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +9%: Electronic components"
+      ]
+    },
+    {
+      "id": "grid_storage.pumped_hydro",
+      "domain": "grid_storage",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Pumped hydro storage",
+        "fr": "Stockage hydraulique par pompage"
+      },
+      "generated": false,
+      "requires": [
+        "grid_storage.ac_transmission",
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Construction (buildings & infrastructure), Machinery & equipment"
+      ]
+    },
+    {
+      "id": "grid_storage.interconnectors",
+      "domain": "grid_storage",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Power interconnectors",
+        "fr": "Interconnexions électriques"
+      },
+      "generated": false,
+      "requires": [
+        "energy.national_grid_hvdc"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +15%: Electronic components, Construction (buildings & infrastructure)"
+      ]
+    },
+    {
+      "id": "grid_storage.microgrids",
+      "domain": "grid_storage",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Microgrids",
+        "fr": "Microréseaux"
+      },
+      "generated": false,
+      "requires": [
+        "grid_storage.ac_transmission",
+        "digital.fixed_internet"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Electronic components, Batteries"
+      ]
+    },
+    {
+      "id": "grid_storage.demand_response",
+      "domain": "grid_storage",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Demand response",
+        "fr": "Effacement de consommation"
+      },
+      "generated": false,
+      "requires": [
+        "energy.smart_grid",
+        "digital.cloud_computing"
+      ],
+      "unlocks": [
+        "grid_storage.vehicle_to_grid"
+      ],
+      "effects": [
+        "Labor productivity +21%: Electronic components, Software & digital"
+      ]
+    },
+    {
+      "id": "grid_storage.long_duration_storage",
+      "domain": "grid_storage",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Long-duration storage",
+        "fr": "Stockage de longue durée"
+      },
+      "generated": false,
+      "requires": [
+        "energy.grid_storage",
+        "extraction_materials.rare_earth_separation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Batteries, Industrial gases"
+      ]
+    },
+    {
+      "id": "grid_storage.vehicle_to_grid",
+      "domain": "grid_storage",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Vehicle-to-grid",
+        "fr": "Recharge bidirectionnelle"
+      },
+      "generated": false,
+      "requires": [
+        "grid_storage.demand_response",
+        "transport_aerospace.electric_mobility"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +33%: Batteries, Electronic components"
+      ]
+    },
+    {
+      "id": "grid_storage.superconducting_transmission",
+      "domain": "grid_storage",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Superconducting transmission",
+        "fr": "Transport supraconducteur"
+      },
+      "generated": false,
+      "requires": [
+        "energy.national_grid_hvdc",
+        "extraction_materials.functional_nanomaterials"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +39%: Electronic components"
+      ]
+    },
+    {
+      "id": "industry.industrial_heat_pumps",
+      "domain": "industry",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Industrial heat pumps",
+        "fr": "Pompes à chaleur industrielles"
+      },
+      "generated": false,
+      "requires": [
+        "industry.process_automation",
+        "energy.utility_renewables"
+      ],
+      "unlocks": [
+        "climate_environment.industrial_decarbonization"
+      ],
+      "effects": [
+        "Maximum capacity +21%: Machinery & equipment, Chemicals, Processed food, Steel, Paper & packaging, Fertilizer"
+      ]
+    },
+    {
+      "id": "construction.reinforced_concrete",
+      "domain": "construction",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Reinforced concrete",
+        "fr": "Béton armé"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "construction.steel_frames"
+      ],
+      "effects": [
+        "Maximum capacity +9%: Construction (buildings & infrastructure), Construction materials"
+      ]
+    },
+    {
+      "id": "construction.steel_frames",
+      "domain": "construction",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Steel-frame construction",
+        "fr": "Ossatures métalliques"
+      },
+      "generated": false,
+      "requires": [
+        "construction.reinforced_concrete"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +9%: Construction (buildings & infrastructure), Steel"
+      ]
+    },
+    {
+      "id": "construction.building_codes",
+      "domain": "construction",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Building codes",
+        "fr": "Codes du bâtiment"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "construction.prefabricated_housing",
+        "construction.seismic_engineering"
+      ],
+      "effects": [
+        "Labor productivity +9%: Construction (buildings & infrastructure), Public administration"
+      ]
+    },
+    {
+      "id": "construction.mechanized_civil_engineering",
+      "domain": "construction",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Mechanized civil engineering",
+        "fr": "Génie civil mécanisé"
+      },
+      "generated": false,
+      "requires": [
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "construction.tunnel_boring",
+        "construction.automated_construction"
+      ],
+      "effects": [
+        "Labor productivity +12%: Construction (buildings & infrastructure), Construction equipment"
+      ]
+    },
+    {
+      "id": "construction.prefabricated_housing",
+      "domain": "construction",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Prefabricated housing",
+        "fr": "Logements préfabriqués"
+      },
+      "generated": false,
+      "requires": [
+        "industry.modular_construction",
+        "construction.building_codes"
+      ],
+      "unlocks": [
+        "construction.high_performance_buildings"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Construction (buildings & infrastructure), Wood products"
+      ]
+    },
+    {
+      "id": "construction.seismic_engineering",
+      "domain": "construction",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Seismic engineering",
+        "fr": "Génie parasismique"
+      },
+      "generated": false,
+      "requires": [
+        "construction.building_codes",
+        "industry.quality_metrology"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Construction (buildings & infrastructure)"
+      ]
+    },
+    {
+      "id": "construction.tunnel_boring",
+      "domain": "construction",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Tunnel boring machines",
+        "fr": "Tunneliers"
+      },
+      "generated": false,
+      "requires": [
+        "construction.mechanized_civil_engineering",
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +18%: Construction (buildings & infrastructure), Construction equipment"
+      ]
+    },
+    {
+      "id": "construction.high_performance_buildings",
+      "domain": "construction",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "High-performance buildings",
+        "fr": "Bâtiments à haute performance"
+      },
+      "generated": false,
+      "requires": [
+        "construction.prefabricated_housing",
+        "energy.smart_grid"
+      ],
+      "unlocks": [
+        "construction.carbon_negative_concrete",
+        "climate_environment.climate_resilient_cities"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Construction (buildings & infrastructure), Electronic components, Real estate"
+      ]
+    },
+    {
+      "id": "construction.automated_construction",
+      "domain": "construction",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Automated construction",
+        "fr": "Construction automatisée"
+      },
+      "generated": false,
+      "requires": [
+        "construction.mechanized_civil_engineering",
+        "industry.industrial_robotics"
+      ],
+      "unlocks": [
+        "construction.self_healing_materials"
+      ],
+      "effects": [
+        "Labor productivity +27%: Construction (buildings & infrastructure)"
+      ]
+    },
+    {
+      "id": "construction.carbon_negative_concrete",
+      "domain": "construction",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Carbon-negative concrete",
+        "fr": "Béton à bilan carbone négatif"
+      },
+      "generated": false,
+      "requires": [
+        "construction.high_performance_buildings",
+        "energy.carbon_capture"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +39%: Construction materials, Construction (buildings & infrastructure)"
+      ]
+    },
+    {
+      "id": "construction.self_healing_materials",
+      "domain": "construction",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Self-healing materials",
+        "fr": "Matériaux autoréparants"
+      },
+      "generated": false,
+      "requires": [
+        "construction.automated_construction",
+        "extraction_materials.functional_nanomaterials"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +39%: Construction (buildings & infrastructure)"
+      ]
+    },
+    {
+      "id": "electronics.industrial_electronics",
+      "domain": "electronics",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Industrial electronics",
+        "fr": "Électronique industrielle"
+      },
+      "generated": false,
+      "requires": [
+        "industry.electrification"
+      ],
+      "unlocks": [
+        "electronics.printed_circuit_boards",
+        "telecom_cyber.broadcast_networks"
+      ],
+      "effects": [
+        "Maximum capacity +9%: Electronic components, Machinery & equipment"
+      ]
+    },
+    {
+      "id": "electronics.printed_circuit_boards",
+      "domain": "electronics",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Printed circuit boards",
+        "fr": "Circuits imprimés"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.industrial_electronics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +9%: Electronic components, Consumer electronics"
+      ]
+    },
+    {
+      "id": "electronics.transistor_manufacturing",
+      "domain": "electronics",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Transistor manufacturing",
+        "fr": "Fabrication de transistors"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology"
+      ],
+      "unlocks": [
+        "electronics.integrated_circuits"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Semiconductors, Consumer electronics"
+      ]
+    },
+    {
+      "id": "electronics.integrated_circuits",
+      "domain": "electronics",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Integrated circuits",
+        "fr": "Circuits intégrés"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.transistor_manufacturing"
+      ],
+      "unlocks": [
+        "electronics.power_electronics",
+        "electronics.optoelectronics",
+        "computing_data.mainframe_computing",
+        "computing_data.personal_computing",
+        "military.industry.missile_systems",
+        "military.industry.military_electronics"
+      ],
+      "effects": [
+        "Labor productivity +12%: Semiconductors, Consumer electronics"
+      ]
+    },
+    {
+      "id": "electronics.power_electronics",
+      "domain": "electronics",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Power electronics",
+        "fr": "Électronique de puissance"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.integrated_circuits",
+        "industry.electrification"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Electronic components, Batteries"
+      ]
+    },
+    {
+      "id": "electronics.optoelectronics",
+      "domain": "electronics",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Optoelectronics",
+        "fr": "Optoélectronique"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.integrated_circuits"
+      ],
+      "unlocks": [
+        "electronics.photonic_integrated_circuits",
+        "telecom_cyber.microwave_links",
+        "telecom_cyber.fiber_optics"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Electronic components, Telecom equipment"
+      ]
+    },
+    {
+      "id": "electronics.wide_bandgap_semiconductors",
+      "domain": "electronics",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Wide-bandgap semiconductors",
+        "fr": "Semi-conducteurs à large bande interdite"
+      },
+      "generated": false,
+      "requires": [
+        "digital.mature_fabs",
+        "extraction_materials.advanced_ceramics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Semiconductors, Electronic components"
+      ]
+    },
+    {
+      "id": "electronics.photonic_integrated_circuits",
+      "domain": "electronics",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Photonic integrated circuits",
+        "fr": "Circuits photoniques intégrés"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.optoelectronics",
+        "digital.advanced_lithography"
+      ],
+      "unlocks": [
+        "military.sam.g6",
+        "telecom_cyber.six_g_networks"
+      ],
+      "effects": [
+        "Maximum capacity +39%: Semiconductors, Telecom equipment"
+      ]
+    },
+    {
+      "id": "computing_data.mainframe_computing",
+      "domain": "computing_data",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Mainframe computing",
+        "fr": "Informatique sur grands systèmes"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.integrated_circuits"
+      ],
+      "unlocks": [
+        "computing_data.database_systems",
+        "computing_data.supercomputing"
+      ],
+      "effects": [
+        "Labor productivity +9%: Banking, Public administration"
+      ]
+    },
+    {
+      "id": "computing_data.personal_computing",
+      "domain": "computing_data",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Personal computing",
+        "fr": "Informatique personnelle"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.integrated_circuits"
+      ],
+      "unlocks": [
+        "computing_data.open_source_ecosystems",
+        "ai_robotics.industrial_control_software"
+      ],
+      "effects": [
+        "Maximum capacity +9%: Consumer electronics, Software & digital"
+      ]
+    },
+    {
+      "id": "computing_data.database_systems",
+      "domain": "computing_data",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Database systems",
+        "fr": "Systèmes de bases de données"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.mainframe_computing"
+      ],
+      "unlocks": [
+        "health.epidemiological_surveillance",
+        "computing_data.distributed_systems",
+        "telecom_cyber.sovereign_internet_exchange",
+        "ai_robotics.expert_systems",
+        "public_systems.electronic_payments"
+      ],
+      "effects": [
+        "Labor productivity +12%: Banking, Insurance, Public administration"
+      ]
+    },
+    {
+      "id": "computing_data.supercomputing",
+      "domain": "computing_data",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Supercomputing",
+        "fr": "Calcul intensif"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.mainframe_computing",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "computing_data.exascale_computing",
+        "telecom_cyber.post_quantum_cryptography",
+        "ai_robotics.reinforcement_learning",
+        "climate_environment.climate_modeling"
+      ],
+      "effects": [
+        "Maximum capacity +15%: R&D, Software & digital"
+      ]
+    },
+    {
+      "id": "computing_data.distributed_systems",
+      "domain": "computing_data",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Distributed systems",
+        "fr": "Systèmes distribués"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.database_systems",
+        "digital.fixed_internet"
+      ],
+      "unlocks": [
+        "ai_robotics.natural_language_processing",
+        "public_systems.interoperable_government"
+      ],
+      "effects": [
+        "Labor productivity +15%: Software & digital, Internet platforms, Media & video games"
+      ]
+    },
+    {
+      "id": "computing_data.open_source_ecosystems",
+      "domain": "computing_data",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Open-source ecosystems",
+        "fr": "Écosystèmes open source"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.personal_computing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Software & digital, R&D"
+      ]
+    },
+    {
+      "id": "computing_data.edge_computing",
+      "domain": "computing_data",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Edge computing",
+        "fr": "Informatique en périphérie"
+      },
+      "generated": false,
+      "requires": [
+        "digital.cloud_computing",
+        "digital.mobile_broadband"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +24%: Software & digital, Telecommunications"
+      ]
+    },
+    {
+      "id": "computing_data.exascale_computing",
+      "domain": "computing_data",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Exascale computing",
+        "fr": "Calcul exascale"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.supercomputing",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "computing_data.neuromorphic_computing",
+        "ai_robotics.foundation_models"
+      ],
+      "effects": [
+        "Maximum capacity +27%: R&D, Software & digital"
+      ]
+    },
+    {
+      "id": "computing_data.neuromorphic_computing",
+      "domain": "computing_data",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Neuromorphic computing",
+        "fr": "Calcul neuromorphique"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.exascale_computing",
+        "extraction_materials.functional_nanomaterials"
+      ],
+      "unlocks": [
+        "computing_data.biological_computing",
+        "ai_robotics.self_improving_ai"
+      ],
+      "effects": [
+        "Maximum capacity +39%: Semiconductors, Software & digital"
+      ]
+    },
+    {
+      "id": "computing_data.biological_computing",
+      "domain": "computing_data",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Biological computing",
+        "fr": "Calcul biologique"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.neuromorphic_computing",
+        "health_biotech.synthetic_biology"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +42%: R&D"
+      ]
+    },
+    {
+      "id": "telecom_cyber.broadcast_networks",
+      "domain": "telecom_cyber",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Broadcast networks",
+        "fr": "Réseaux de diffusion"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.industrial_electronics"
+      ],
+      "unlocks": [
+        "public_systems.emergency_services"
+      ],
+      "effects": [
+        "Maximum capacity +9%: Telecommunications, Telecom equipment"
+      ]
+    },
+    {
+      "id": "telecom_cyber.microwave_links",
+      "domain": "telecom_cyber",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Microwave links",
+        "fr": "Liaisons hertziennes"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.optoelectronics"
+      ],
+      "unlocks": [
+        "telecom_cyber.satellite_communications"
+      ],
+      "effects": [
+        "Labor productivity +9%: Telecommunications"
+      ]
+    },
+    {
+      "id": "telecom_cyber.fiber_optics",
+      "domain": "telecom_cyber",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Fiber optics",
+        "fr": "Fibre optique"
+      },
+      "generated": false,
+      "requires": [
+        "digital.fixed_internet",
+        "electronics.optoelectronics"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Telecommunications, Telecom equipment"
+      ]
+    },
+    {
+      "id": "telecom_cyber.satellite_communications",
+      "domain": "telecom_cyber",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Satellite communications",
+        "fr": "Communications par satellite"
+      },
+      "generated": false,
+      "requires": [
+        "telecom_cyber.microwave_links",
+        "space.orbital_launch"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Telecommunications, Aerospace components"
+      ]
+    },
+    {
+      "id": "telecom_cyber.sovereign_internet_exchange",
+      "domain": "telecom_cyber",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Sovereign Internet exchange",
+        "fr": "Point d’échange Internet souverain"
+      },
+      "generated": false,
+      "requires": [
+        "digital.fixed_internet",
+        "computing_data.database_systems"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +15%: Internet platforms, Public administration"
+      ]
+    },
+    {
+      "id": "telecom_cyber.five_g_networks",
+      "domain": "telecom_cyber",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "5G networks",
+        "fr": "Réseaux 5G"
+      },
+      "generated": false,
+      "requires": [
+        "digital.mobile_broadband",
+        "digital.mature_fabs"
+      ],
+      "unlocks": [
+        "telecom_cyber.six_g_networks"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Telecommunications, Telecom equipment"
+      ]
+    },
+    {
+      "id": "telecom_cyber.post_quantum_cryptography",
+      "domain": "telecom_cyber",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Post-quantum cryptography",
+        "fr": "Cryptographie post-quantique"
+      },
+      "generated": false,
+      "requires": [
+        "digital.systemic_cybersecurity",
+        "computing_data.supercomputing"
+      ],
+      "unlocks": [
+        "telecom_cyber.quantum_communications"
+      ],
+      "effects": [
+        "Labor productivity +24%: Banking, Military electronics, Public administration"
+      ]
+    },
+    {
+      "id": "telecom_cyber.six_g_networks",
+      "domain": "telecom_cyber",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "6G networks",
+        "fr": "Réseaux 6G"
+      },
+      "generated": false,
+      "requires": [
+        "telecom_cyber.five_g_networks",
+        "electronics.photonic_integrated_circuits"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +39%: Telecommunications, Telecom equipment"
+      ]
+    },
+    {
+      "id": "telecom_cyber.quantum_communications",
+      "domain": "telecom_cyber",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Quantum communications",
+        "fr": "Communications quantiques"
+      },
+      "generated": false,
+      "requires": [
+        "telecom_cyber.post_quantum_cryptography",
+        "digital.quantum_sensing"
+      ],
+      "unlocks": [
+        "ai_robotics.human_ai_collectives"
+      ],
+      "effects": [
+        "Labor productivity +42%: Telecommunications, Military electronics"
+      ]
+    },
+    {
+      "id": "ai_robotics.expert_systems",
+      "domain": "ai_robotics",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Expert systems",
+        "fr": "Systèmes experts"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.database_systems"
+      ],
+      "unlocks": [
+        "ai_robotics.computer_vision",
+        "ai_robotics.natural_language_processing"
+      ],
+      "effects": [
+        "Labor productivity +9%: Business services, Public administration"
+      ]
+    },
+    {
+      "id": "ai_robotics.industrial_control_software",
+      "domain": "ai_robotics",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Industrial control software",
+        "fr": "Logiciels de contrôle industriel"
+      },
+      "generated": false,
+      "requires": [
+        "computing_data.personal_computing",
+        "industry.process_automation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +12%: Machinery & equipment, Software & digital"
+      ]
+    },
+    {
+      "id": "ai_robotics.computer_vision",
+      "domain": "ai_robotics",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Computer vision",
+        "fr": "Vision par ordinateur"
+      },
+      "generated": false,
+      "requires": [
+        "ai_robotics.expert_systems",
+        "digital.chip_design"
+      ],
+      "unlocks": [
+        "health.robotic_surgery",
+        "ai_robotics.general_purpose_robotics"
+      ],
+      "effects": [
+        "Maximum capacity +15%: Software & digital, Consumer electronics"
+      ]
+    },
+    {
+      "id": "ai_robotics.natural_language_processing",
+      "domain": "ai_robotics",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Natural language processing",
+        "fr": "Traitement automatique du langage"
+      },
+      "generated": false,
+      "requires": [
+        "ai_robotics.expert_systems",
+        "computing_data.distributed_systems"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +15%: Software & digital, Business services"
+      ]
+    },
+    {
+      "id": "ai_robotics.reinforcement_learning",
+      "domain": "ai_robotics",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Reinforcement learning",
+        "fr": "Apprentissage par renforcement"
+      },
+      "generated": false,
+      "requires": [
+        "digital.machine_learning",
+        "computing_data.supercomputing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Software & digital, R&D"
+      ]
+    },
+    {
+      "id": "ai_robotics.foundation_models",
+      "domain": "ai_robotics",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Foundation models",
+        "fr": "Modèles de fondation"
+      },
+      "generated": false,
+      "requires": [
+        "digital.machine_learning",
+        "computing_data.exascale_computing"
+      ],
+      "unlocks": [
+        "ai_robotics.embodied_ai",
+        "public_systems.anticipatory_governance"
+      ],
+      "effects": [
+        "Labor productivity +27%: Software & digital, Business services, R&D"
+      ]
+    },
+    {
+      "id": "ai_robotics.general_purpose_robotics",
+      "domain": "ai_robotics",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "General-purpose robotics",
+        "fr": "Robotique polyvalente"
+      },
+      "generated": false,
+      "requires": [
+        "ai_robotics.computer_vision",
+        "industry.industrial_robotics"
+      ],
+      "unlocks": [
+        "ai_robotics.embodied_ai"
+      ],
+      "effects": [
+        "Labor productivity +27%: Machinery & equipment, Construction (buildings & infrastructure), Transport & logistics, Industrial minerals, Waste & recycling"
+      ]
+    },
+    {
+      "id": "ai_robotics.embodied_ai",
+      "domain": "ai_robotics",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Embodied AI",
+        "fr": "IA incarnée"
+      },
+      "generated": false,
+      "requires": [
+        "ai_robotics.foundation_models",
+        "ai_robotics.general_purpose_robotics"
+      ],
+      "unlocks": [
+        "ai_robotics.human_ai_collectives"
+      ],
+      "effects": [
+        "Maximum capacity +39%: Machinery & equipment, Software & digital"
+      ]
+    },
+    {
+      "id": "ai_robotics.self_improving_ai",
+      "domain": "ai_robotics",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Self-improving AI",
+        "fr": "IA auto-améliorante"
+      },
+      "generated": false,
+      "requires": [
+        "digital.autonomous_agents",
+        "computing_data.neuromorphic_computing"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +45%: R&D, Software & digital"
+      ]
+    },
+    {
+      "id": "ai_robotics.human_ai_collectives",
+      "domain": "ai_robotics",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Human-AI collectives",
+        "fr": "Collectifs humains-IA"
+      },
+      "generated": false,
+      "requires": [
+        "ai_robotics.embodied_ai",
+        "telecom_cyber.quantum_communications"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +42%: Education, R&D, Public administration"
+      ]
+    },
+    {
+      "id": "public_systems.census_statistics",
+      "domain": "public_systems",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Census and statistics",
+        "fr": "Recensement et statistiques"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "public_systems.civil_registration",
+        "public_systems.public_accounting",
+        "climate_environment.emissions_inventory"
+      ],
+      "effects": [
+        "Labor productivity +9%: Public administration"
+      ]
+    },
+    {
+      "id": "public_systems.civil_registration",
+      "domain": "public_systems",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Civil registration",
+        "fr": "État civil"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.census_statistics"
+      ],
+      "unlocks": [
+        "public_systems.emergency_services",
+        "public_systems.geospatial_land_registry"
+      ],
+      "effects": [
+        "Maximum capacity +9%: Public administration, Health & social care"
+      ]
+    },
+    {
+      "id": "public_systems.public_accounting",
+      "domain": "public_systems",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Public accounting",
+        "fr": "Comptabilité publique"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.census_statistics"
+      ],
+      "unlocks": [
+        "public_systems.tax_administration",
+        "public_systems.electronic_payments"
+      ],
+      "effects": [
+        "Labor productivity +9%: Public administration, Banking"
+      ]
+    },
+    {
+      "id": "public_systems.tax_administration",
+      "domain": "public_systems",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Tax administration",
+        "fr": "Administration fiscale"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.public_accounting"
+      ],
+      "unlocks": [
+        "public_systems.real_time_fiscal_systems"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Public administration"
+      ]
+    },
+    {
+      "id": "public_systems.emergency_services",
+      "domain": "public_systems",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Emergency services",
+        "fr": "Services nationaux d’urgence"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.civil_registration",
+        "telecom_cyber.broadcast_networks"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Public administration, Health & social care"
+      ]
+    },
+    {
+      "id": "public_systems.electronic_payments",
+      "domain": "public_systems",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Electronic payments",
+        "fr": "Paiements électroniques"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.public_accounting",
+        "computing_data.database_systems"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +15%: Banking, Retail trade, Hotels, Restaurants, Tourism, Personal services, Recreation & culture"
+      ]
+    },
+    {
+      "id": "public_systems.geospatial_land_registry",
+      "domain": "public_systems",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Geospatial land registry",
+        "fr": "Registre foncier géospatial"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.civil_registration",
+        "space.earth_observation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +15%: Real estate, Public administration"
+      ]
+    },
+    {
+      "id": "public_systems.interoperable_government",
+      "domain": "public_systems",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Interoperable government",
+        "fr": "Administration interopérable"
+      },
+      "generated": false,
+      "requires": [
+        "digital.digital_identity_services",
+        "computing_data.distributed_systems"
+      ],
+      "unlocks": [
+        "public_systems.real_time_fiscal_systems"
+      ],
+      "effects": [
+        "Labor productivity +24%: Public administration"
+      ]
+    },
+    {
+      "id": "public_systems.real_time_fiscal_systems",
+      "domain": "public_systems",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Real-time fiscal systems",
+        "fr": "Systèmes fiscaux en temps réel"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.tax_administration",
+        "public_systems.interoperable_government"
+      ],
+      "unlocks": [
+        "public_systems.anticipatory_governance"
+      ],
+      "effects": [
+        "Maximum capacity +24%: Public administration, Banking"
+      ]
+    },
+    {
+      "id": "public_systems.digital_democracy",
+      "domain": "public_systems",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Digital democracy",
+        "fr": "Démocratie numérique"
+      },
+      "generated": false,
+      "requires": [
+        "digital.digital_identity_services",
+        "digital.systemic_cybersecurity"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +21%: Public administration, Internet platforms"
+      ]
+    },
+    {
+      "id": "public_systems.anticipatory_governance",
+      "domain": "public_systems",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Anticipatory governance",
+        "fr": "Gouvernance anticipatrice"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.real_time_fiscal_systems",
+        "ai_robotics.foundation_models"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +39%: Public administration"
+      ]
+    },
+    {
+      "id": "climate_environment.meteorological_observation",
+      "domain": "climate_environment",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Meteorological observation",
+        "fr": "Observation météorologique"
+      },
+      "generated": false,
+      "requires": [],
+      "unlocks": [
+        "climate_environment.climate_modeling"
+      ],
+      "effects": [
+        "Maximum capacity +9%: R&D, Public administration"
+      ]
+    },
+    {
+      "id": "climate_environment.emissions_inventory",
+      "domain": "climate_environment",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Emissions inventory",
+        "fr": "Inventaire des émissions"
+      },
+      "generated": false,
+      "requires": [
+        "public_systems.census_statistics"
+      ],
+      "unlocks": [
+        "climate_environment.urban_air_quality",
+        "climate_environment.industrial_decarbonization"
+      ],
+      "effects": [
+        "Labor productivity +9%: Public administration, Business services"
+      ]
+    },
+    {
+      "id": "climate_environment.pollution_control",
+      "domain": "climate_environment",
+      "tier": 0,
+      "cost": 35,
+      "name": {
+        "en": "Pollution control",
+        "fr": "Contrôle de la pollution"
+      },
+      "generated": false,
+      "requires": [
+        "food_water.sewerage_networks"
+      ],
+      "unlocks": [
+        "climate_environment.ecosystem_restoration",
+        "climate_environment.circular_economy"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Water & sanitation, Waste & recycling"
+      ]
+    },
+    {
+      "id": "climate_environment.urban_air_quality",
+      "domain": "climate_environment",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Urban air quality",
+        "fr": "Qualité de l’air urbain"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.emissions_inventory",
+        "health.epidemiological_surveillance"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +15%: Health & social care, Public administration"
+      ]
+    },
+    {
+      "id": "climate_environment.climate_modeling",
+      "domain": "climate_environment",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Climate modeling",
+        "fr": "Modélisation du climat"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.meteorological_observation",
+        "computing_data.supercomputing"
+      ],
+      "unlocks": [
+        "climate_environment.climate_resilient_cities",
+        "climate_environment.carbon_removal",
+        "climate_environment.solar_radiation_management"
+      ],
+      "effects": [
+        "Maximum capacity +18%: R&D"
+      ]
+    },
+    {
+      "id": "climate_environment.ecosystem_restoration",
+      "domain": "climate_environment",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Ecosystem restoration",
+        "fr": "Restauration des écosystèmes"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.pollution_control",
+        "agriculture.soil_science"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +15%: Raw timber, Fish, Fruits & vegetables"
+      ]
+    },
+    {
+      "id": "climate_environment.circular_economy",
+      "domain": "climate_environment",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Circular economy",
+        "fr": "Économie circulaire"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.pollution_control",
+        "industry.process_automation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Waste & recycling, Base metals, Plastics"
+      ]
+    },
+    {
+      "id": "climate_environment.industrial_decarbonization",
+      "domain": "climate_environment",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Industrial decarbonization",
+        "fr": "Décarbonation industrielle"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.emissions_inventory",
+        "industry.industrial_heat_pumps"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +24%: Steel, Construction materials, Chemicals"
+      ]
+    },
+    {
+      "id": "climate_environment.climate_resilient_cities",
+      "domain": "climate_environment",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Climate-resilient cities",
+        "fr": "Villes résilientes au climat"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.climate_modeling",
+        "construction.high_performance_buildings"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Construction (buildings & infrastructure), Public administration"
+      ]
+    },
+    {
+      "id": "climate_environment.carbon_removal",
+      "domain": "climate_environment",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Carbon removal",
+        "fr": "Élimination du carbone"
+      },
+      "generated": false,
+      "requires": [
+        "energy.carbon_capture",
+        "climate_environment.climate_modeling"
+      ],
+      "unlocks": [
+        "climate_environment.planetary_stabilization"
+      ],
+      "effects": [
+        "Maximum capacity +39%: Carbon feedstock, Waste & recycling"
+      ]
+    },
+    {
+      "id": "climate_environment.solar_radiation_management",
+      "domain": "climate_environment",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Solar radiation management",
+        "fr": "Gestion du rayonnement solaire"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.climate_modeling",
+        "space.earth_observation"
+      ],
+      "unlocks": [
+        "climate_environment.planetary_stabilization"
+      ],
+      "effects": [
+        "Maximum capacity +39%: R&D, Aerospace components"
+      ]
+    },
+    {
+      "id": "climate_environment.planetary_stabilization",
+      "domain": "climate_environment",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Planetary climate stabilization",
+        "fr": "Stabilisation du climat planétaire"
+      },
+      "generated": false,
+      "requires": [
+        "climate_environment.carbon_removal",
+        "climate_environment.solar_radiation_management"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +45%: R&D, Public administration"
+      ]
+    },
+    {
+      "id": "strategic_technologies.uranium_enrichment",
+      "domain": "strategic_technologies",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Uranium enrichment",
+        "fr": "Enrichissement de l’uranium"
+      },
+      "generated": false,
+      "requires": [
+        "energy.fission_gen23",
+        "extraction_materials.advanced_ore_processing"
+      ],
+      "unlocks": [
+        "strategic_technologies.weapon_design"
+      ],
+      "effects": [
+        "Maximum capacity +18%: Uranium"
+      ]
+    },
+    {
+      "id": "strategic_technologies.weapon_design",
+      "domain": "strategic_technologies",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Nuclear weapon design",
+        "fr": "Conception d’armes nucléaires"
+      },
+      "generated": false,
+      "requires": [
+        "strategic_technologies.uranium_enrichment",
+        "defense_air_strategic.ballistic_reentry"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Maximum capacity +24%: Missiles and guided systems, Military explosives"
+      ]
+    },
+    {
+      "id": "strategic_technologies.early_warning_networks",
+      "domain": "strategic_technologies",
+      "tier": 2,
+      "cost": 125,
+      "name": {
+        "en": "Early-warning networks",
+        "fr": "Réseaux d’alerte avancée"
+      },
+      "generated": false,
+      "requires": [
+        "digital.chip_design",
+        "space.earth_observation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +24%: Military electronics"
+      ]
+    },
+    {
+      "id": "strategic_technologies.autonomous_deterrence",
+      "domain": "strategic_technologies",
+      "tier": 3,
+      "cost": 230,
+      "name": {
+        "en": "Autonomous deterrence",
+        "fr": "Dissuasion autonome"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.nuclear_command",
+        "digital.autonomous_agents",
+        "military.satellite.g5"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Labor productivity +45%: Military electronics, Missiles and guided systems"
+      ]
+    },
+    {
+      "id": "military.industry.land_weapons",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 90,
+      "name": {
+        "en": "Vehicle and artillery manufacturing",
+        "fr": "Fabrication de véhicules et d'artillerie"
+      },
+      "generated": false,
+      "requires": [
+        "industry.quality_metrology",
+        "industry.cnc_machine_tools"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: military:industry:land_weapons"
+      ]
+    },
+    {
+      "id": "military.industry.military_aircraft",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 190,
+      "name": {
+        "en": "Military aircraft manufacturing",
+        "fr": "Fabrication aéronautique militaire"
+      },
+      "generated": false,
+      "requires": [
+        "defense_air_strategic.military_propulsion",
+        "industry.process_automation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: military:industry:military_aircraft"
+      ]
+    },
+    {
+      "id": "military.industry.naval_military",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 180,
+      "name": {
+        "en": "Military shipbuilding",
+        "fr": "Construction navale militaire"
+      },
+      "generated": false,
+      "requires": [
+        "industry.cnc_machine_tools",
+        "industry.quality_metrology"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: military:industry:naval_military"
+      ]
+    },
+    {
+      "id": "military.industry.missile_systems",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 190,
+      "name": {
+        "en": "Missile and air-defense system manufacturing",
+        "fr": "Fabrication de missiles et de systèmes sol-air"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.integrated_circuits",
+        "industry.process_automation"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: military:industry:missile_systems"
+      ]
+    },
+    {
+      "id": "military.industry.military_electronics",
+      "domain": "defense_conventional",
+      "tier": 2,
+      "cost": 160,
+      "name": {
+        "en": "Military electronics and space-system manufacturing",
+        "fr": "Fabrication de systèmes militaires électroniques et spatiaux"
+      },
+      "generated": false,
+      "requires": [
+        "electronics.integrated_circuits",
+        "industry.quality_metrology"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: military:industry:military_electronics"
+      ]
+    },
+    {
+      "id": "military.industry.ammunition",
+      "domain": "defense_conventional",
+      "tier": 1,
+      "cost": 70,
+      "name": {
+        "en": "Ammunition manufacturing",
+        "fr": "Fabrication de munitions"
+      },
+      "generated": false,
+      "requires": [
+        "industry.standardized_production",
+        "industry.quality_metrology"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: military:industry:ammunition"
+      ]
+    }
+  ]
+}

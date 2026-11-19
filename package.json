@@ -1,0 +1,10 @@
+{
+  "name": "geoplanetical-flavortext",
+  "version": "0.3.1",
+  "private": true,
+  "description": "Geoplanetical - Tech Descriptions: a short description for every technology in the research tree",
+  "license": "CC0-1.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
