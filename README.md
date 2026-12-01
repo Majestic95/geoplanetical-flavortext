@@ -7,13 +7,25 @@ is. This mod adds two plain sentences per technology: what it is, and how it imp
 > Flavor text, Industrial robotics: *Programmable robot arms weld, paint and assemble products on factory lines. Car,
 > electronics and machinery factories produce the same output with fewer workers.*
 
-**Status:** the English text is complete (237 texts covering all 272 technologies of game build 26734764, game version 1.1.5). The mod is
+**Status:** the English text is complete (239 texts covering all 274 technologies of game build 27016717, game version 1.2.0). The mod is
 built (`mod/geoplanetical-tech-flavor/`, shown in mod loaders as "Geoplanetical - Tech Descriptions") and runs in the
-[Geoplanetical Mod Loader](https://github.com/Majestic95/geoplanetical-modloader) 0.9.0 or later (the loader release for game 1.1.5), single player. It
+[Geoplanetical Mod Loader](https://github.com/Majestic95/geoplanetical-modloader) 0.11.0 or later (the loader release for game 1.2.0), single player. It
 changes only what the screen shows, never the simulation.
 
-**Install:** add the `mod/geoplanetical-tech-flavor` folder (or a zip of it) to the Geoplanetical Mod Loader: drop it
-onto the loader's window or click **Add mod...**, then **Play with mods**.
+## Installing
+
+1. Get the [Geoplanetical Mod Loader](https://github.com/Majestic95/geoplanetical-modloader/releases/latest)
+   (0.11.0 or later): download `GeoplaneticalModLoader-<version>.zip` and unzip it anywhere.
+2. Run `GeoplaneticalModLoader.exe`. The first time, it offers to get game 1.2.0, the version this mod is made for:
+   click **Yes, get it with Steam** and follow the steps on screen (one paste into Steam's console).
+3. From this repository's [Releases](https://github.com/Majestic95/geoplanetical-flavortext/releases/latest), download
+   `geoplanetical-tech-descriptions-<version>.zip` and drop it onto the loader's window (no need to unzip it).
+4. Leave **Geoplanetical - Tech Descriptions** switched on and click **Play**. Open the research panel: each
+   technology shows its description under its name.
+
+Single player. It changes only what the screen shows, never the simulation or your saves. To update, drop the new
+zip the same way. Version 0.4.0 is for game 1.2.0 only; 0.3.1 is the version for game 1.1.5. Games saved in 1.1.5 or
+earlier are not supported in 1.2.0, so finish a 1.1.5 game before you update.
 
 ## Translating the mod
 
@@ -102,7 +114,7 @@ It parses as the body of a function, as the loader runs it.
 - Running it twice in the same page is safe: the second run sees the global `geoplanetical-tech-flavor:descriptions`
   (non-enumerable, frozen: `{ version, lookup }`) and does nothing.
 
-**Which builds.** It is claimed to work only on the game builds in `builds` (now 26734764, game version 1.1.5): for it,
+**Which builds.** It is claimed to work only on the game builds in `builds` (now 27016717, game version 1.2.0): for it,
 the research panel's code and the technology list were checked against the script. On another build it usually shows
 nothing if the panel changed, and touches nothing outside its own caption. The Geoplanetical Mod Loader runs it only
 on a listed build.

@@ -1,6 +1,6 @@
-# Technology catalog (build 26734764)
+# Technology catalog (build 27016717)
 
-Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 272 technologies in 19 domains; 51 are equipment generations whose name the game builds from the class. Languages: cs, de, el, en, es, fr, hu, id, it, ja, ko, nl, pl, pt-BR, ru, th, tr, uk, zh-Hans.
+Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 274 technologies in 19 domains; 51 are equipment generations whose name the game builds from the class. Languages: cs, de, el, en, es, fr, hu, id, it, ja, ko, nl, pl, pt-BR, ru, th, tr, uk, zh-Hans.
 
 ## Agriculture (`agriculture`, 12)
 
@@ -36,7 +36,7 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 | 3 | Cellular proteins | `agriculture.cellular_proteins` | Synthetic biology; Ultra-precise recycling | Maximum capacity +30%: Processed food |
 | 3 | Closed-loop food systems | `food_water.closed_loop_food_systems` | Precision fermentation; Wastewater reuse | Maximum capacity +42%: Processed food, Fruits & vegetables |
 
-## Health (`health`, 12)
+## Health (`health`, 13)
 
 | Tier | Technology | Id | Requires | Effects |
 |---|---|---|---|---|
@@ -51,9 +51,10 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 | 1 | Intensive care | `health.intensive_care` | Surgical asepsis; Medical imaging | Maximum capacity +18%: Health & social care, Medical devices |
 | 1 | Transplant medicine | `health.transplant_medicine` | Surgical asepsis; Intensive care | Labor productivity +18%: Health & social care |
 | 2 | Robotic surgery | `health.robotic_surgery` | Intensive care; Computer vision; Industrial robotics | Labor productivity +27%: Health & social care |
+| 3 | Extracorporeal neonatology | `health.extracorporeal_neonatology` | Intensive care; Regenerative medicine | Maximum capacity +12%: Health & social care |
 | 3 | Regenerative medicine | `health.regenerative_medicine` | Transplant medicine; Cell therapies | Maximum capacity +42%: Health & social care |
 
-## Biotechnology (`biotech`, 12)
+## Biotechnology (`biotech`, 13)
 
 | Tier | Technology | Id | Requires | Effects |
 |---|---|---|---|---|
@@ -66,6 +67,7 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 | 2 | Precision medicine | `health_biotech.precision_medicine` | Genomics; Machine learning | Labor productivity +21%: Health & social care, Pharmaceuticals |
 | 3 | Xenotransplantation | `biotech.xenotransplantation` | Cell therapies; Gene editing | Maximum capacity +42%: Health & social care |
 | 3 | Cultivated organs | `health_biotech.cultivated_organs` | Synthetic biology; Additive manufacturing | Maximum capacity +30%: Medical devices, Health & social care |
+| 3 | Gestation outside the body | `health_biotech.full_ectogenesis` | Extracorporeal neonatology; Cultivated organs | Unlocks capability: biotech:ectogenesis; Maximum capacity +6%: Health & social care |
 | 3 | Gene editing | `health_biotech.gene_editing` | Bioproduction and messenger RNA | Maximum capacity +27%: Pharmaceuticals, R&D |
 | 3 | Senescence therapies | `health_biotech.senescence_therapies` | Cultivated organs; Fault-tolerant quantum computing | Maximum capacity +36%: Pharmaceuticals, Health & social care |
 | 3 | Synthetic biology | `health_biotech.synthetic_biology` | Gene editing; Autonomous agents | Maximum capacity +27%: Specialty chemicals, Pharmaceuticals, Processed food |
@@ -159,8 +161,8 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 
 | Tier | Technology | Id | Requires | Effects |
 |---|---|---|---|---|
-| 0 | Intermodal freight | `transport_aerospace.intermodal_freight` | Road logistics | Maximum capacity +15%: Public transit, Sea transport (passengers), Transport & logistics, Wholesale trade |
-| 0 | Road logistics | `transport_aerospace.road_logistics` | - | Labor productivity +12%: Transport & logistics, Wholesale trade, Retail trade |
+| 0 | Intermodal freight | `transport_aerospace.intermodal_freight` | Road logistics | Maximum capacity +15%: Public transit, Sea transport (passengers), Trucking & warehousing, Wholesale trade |
+| 0 | Road logistics | `transport_aerospace.road_logistics` | - | Labor productivity +12%: Trucking & warehousing, Wholesale trade, Retail trade |
 | 1 | Civil jet airframes | `transport_aerospace.civil_jet_airframe` | CNC machine tools; Lightweight alloys and composites | Maximum capacity +18%: Aerospace & defense, Aerospace components |
 | 1 | Efficient shipbuilding | `transport_aerospace.efficient_shipbuilding` | Intermodal freight; CNC machine tools | Labor productivity +21%: Civilian ships, Sea transport (passengers) |
 | 1 | Electrified rail | `transport_aerospace.electrified_rail` | Intermodal freight; Industrial electrification | Labor productivity +18%: Public transit |
@@ -169,7 +171,7 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 | 2 | Electric mobility | `transport_aerospace.electric_mobility` | Grid storage; Mature semiconductor fabs | Maximum capacity +24%: Automobiles, Batteries |
 | 2 | High-speed rail | `transport_aerospace.high_speed_rail` | Electrified rail; Metrology and quality control | Maximum capacity +18%: Public transit, Construction (buildings & infrastructure) |
 | 2 | Modern turbofans | `transport_aerospace.modern_turbofans` | Civil jet airframes; Superalloys | Maximum capacity +24%: Aerospace & defense, Aerospace components, Air transport |
-| 3 | Autonomous logistics | `transport_aerospace.autonomous_logistics` | Electric mobility; Autonomous agents | Labor productivity +33%: Transport & logistics, Public transit, Sea transport (passengers) |
+| 3 | Autonomous logistics | `transport_aerospace.autonomous_logistics` | Electric mobility; Autonomous agents | Labor productivity +33%: Trucking & warehousing, Public transit, Sea transport (passengers) |
 | 3 | Low-carbon aviation | `transport_aerospace.low_carbon_aviation` | Composite airframes; Hydrogen and synthetic fuels | Maximum capacity +30%: Aerospace & defense, Air transport, Hydrogen |
 
 ## Electronics (`electronics`, 12)
@@ -214,14 +216,14 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 | 0 | Broadcast networks | `telecom_cyber.broadcast_networks` | Industrial electronics | Maximum capacity +9%: Telecommunications, Telecom equipment |
 | 0 | Microwave links | `telecom_cyber.microwave_links` | Optoelectronics | Labor productivity +9%: Telecommunications |
 | 1 | Mobile broadband | `digital.mobile_broadband` | Fixed internet | Maximum capacity +15%: Telecommunications, Internet platforms, Retail trade, Hotels, Restaurants, Tourism, Personal services, Recreation & culture, Media & video games |
-| 1 | Fiber optics | `telecom_cyber.fiber_optics` | Fixed internet; Optoelectronics | Maximum capacity +15%: Telecommunications, Telecom equipment |
+| 1 | Fiber optics | `telecom_cyber.fiber_optics` | Fixed internet | Maximum capacity +15%: Telecommunications, Telecom equipment |
 | 1 | Satellite communications | `telecom_cyber.satellite_communications` | Microwave links; Orbital launch | Maximum capacity +15%: Telecommunications, Aerospace components |
 | 1 | Sovereign Internet exchange | `telecom_cyber.sovereign_internet_exchange` | Fixed internet; Database systems | Labor productivity +15%: Internet platforms, Public administration |
 | 2 | Systemic cybersecurity | `digital.systemic_cybersecurity` | Cloud computing | Maximum capacity +18%: Software & digital, Telecommunications, Banking, Insurance, Business services |
-| 2 | 5G networks | `telecom_cyber.five_g_networks` | Mobile broadband; Mature semiconductor fabs | Maximum capacity +24%: Telecommunications, Telecom equipment |
+| 2 | 5G networks | `telecom_cyber.five_g_networks` | Mobile broadband | Maximum capacity +24%: Telecommunications, Telecom equipment |
 | 2 | Post-quantum cryptography | `telecom_cyber.post_quantum_cryptography` | Systemic cybersecurity; Supercomputing | Labor productivity +24%: Banking, Military electronics, Public administration |
 | 3 | Quantum communications | `telecom_cyber.quantum_communications` | Post-quantum cryptography; Quantum sensors | Labor productivity +42%: Telecommunications, Military electronics |
-| 3 | 6G networks | `telecom_cyber.six_g_networks` | 5G networks; Photonic integrated circuits | Maximum capacity +39%: Telecommunications, Telecom equipment |
+| 3 | 6G networks | `telecom_cyber.six_g_networks` | 5G networks; Fiber optics | Maximum capacity +39%: Telecommunications, Telecom equipment |
 
 ## AI & robotics (`ai_robotics`, 12)
 
@@ -232,13 +234,13 @@ Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 2
 | 1 | Computer vision | `ai_robotics.computer_vision` | Expert systems; Chip design | Maximum capacity +15%: Software & digital, Consumer electronics |
 | 1 | Natural language processing | `ai_robotics.natural_language_processing` | Expert systems; Distributed systems | Labor productivity +15%: Software & digital, Business services |
 | 2 | Foundation models | `ai_robotics.foundation_models` | Machine learning; Exascale computing | Labor productivity +27%: Software & digital, Business services, R&D |
-| 2 | General-purpose robotics | `ai_robotics.general_purpose_robotics` | Computer vision; Industrial robotics | Labor productivity +27%: Machinery & equipment, Construction (buildings & infrastructure), Transport & logistics, Industrial minerals, Waste & recycling |
+| 2 | General-purpose robotics | `ai_robotics.general_purpose_robotics` | Computer vision; Industrial robotics | Labor productivity +27%: Machinery & equipment, Construction (buildings & infrastructure), Trucking & warehousing, Industrial minerals, Waste & recycling |
 | 2 | Reinforcement learning | `ai_robotics.reinforcement_learning` | Machine learning; Supercomputing | Maximum capacity +24%: Software & digital, R&D |
 | 2 | Machine learning | `digital.machine_learning` | Cloud computing; Chip design | Labor productivity +24%: Software & digital, R&D, Business services |
 | 3 | Embodied AI | `ai_robotics.embodied_ai` | Foundation models; General-purpose robotics | Maximum capacity +39%: Machinery & equipment, Software & digital |
 | 3 | Human-AI collectives | `ai_robotics.human_ai_collectives` | Embodied AI; Quantum communications | Labor productivity +42%: Education, R&D, Public administration |
 | 3 | Self-improving AI | `ai_robotics.self_improving_ai` | Autonomous agents; Neuromorphic computing | Maximum capacity +45%: R&D, Software & digital |
-| 3 | Autonomous agents | `digital.autonomous_agents` | Machine learning; Advanced lithography | Labor productivity +33%: Software & digital, Business services, Transport & logistics |
+| 3 | Autonomous agents | `digital.autonomous_agents` | Machine learning; Advanced lithography | Labor productivity +33%: Software & digital, Business services, Trucking & warehousing |
 
 ## Public systems (`public_systems`, 12)
 

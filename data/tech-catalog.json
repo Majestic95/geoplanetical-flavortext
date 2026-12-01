@@ -1,6 +1,6 @@
 {
-  "build": "26734764",
-  "count": 272,
+  "build": "27016717",
+  "count": 274,
   "languages": [
     "cs",
     "de",
@@ -36,12 +36,12 @@
     {
       "id": "health",
       "name": "Health",
-      "count": 12
+      "count": 13
     },
     {
       "id": "biotech",
       "name": "Biotechnology",
-      "count": 12
+      "count": 13
     },
     {
       "id": "energy",
@@ -1350,8 +1350,7 @@
         "defense_air_strategic.cruise_missiles",
         "space.earth_observation",
         "electronics.wide_bandgap_semiconductors",
-        "computing_data.exascale_computing",
-        "telecom_cyber.five_g_networks"
+        "computing_data.exascale_computing"
       ],
       "effects": [
         "Maximum capacity +24%: Semiconductors, Electronic components"
@@ -1466,7 +1465,7 @@
         "strategic_technologies.autonomous_deterrence"
       ],
       "effects": [
-        "Labor productivity +33%: Software & digital, Business services, Transport & logistics"
+        "Labor productivity +33%: Software & digital, Business services, Trucking & warehousing"
       ]
     },
     {
@@ -1743,7 +1742,8 @@
         "industry.additive_manufacturing"
       ],
       "unlocks": [
-        "health_biotech.senescence_therapies"
+        "health_biotech.senescence_therapies",
+        "health_biotech.full_ectogenesis"
       ],
       "effects": [
         "Maximum capacity +30%: Medical devices, Health & social care"
@@ -1769,6 +1769,26 @@
       ]
     },
     {
+      "id": "health_biotech.full_ectogenesis",
+      "domain": "biotech",
+      "tier": 3,
+      "cost": 620,
+      "name": {
+        "en": "Gestation outside the body",
+        "fr": "Gestation hors du corps"
+      },
+      "generated": false,
+      "requires": [
+        "health.extracorporeal_neonatology",
+        "health_biotech.cultivated_organs"
+      ],
+      "unlocks": [],
+      "effects": [
+        "Unlocks capability: biotech:ectogenesis",
+        "Maximum capacity +6%: Health & social care"
+      ]
+    },
+    {
       "id": "transport_aerospace.road_logistics",
       "domain": "transport_logistics",
       "tier": 0,
@@ -1783,7 +1803,7 @@
         "transport_aerospace.intermodal_freight"
       ],
       "effects": [
-        "Labor productivity +12%: Transport & logistics, Wholesale trade, Retail trade"
+        "Labor productivity +12%: Trucking & warehousing, Wholesale trade, Retail trade"
       ]
     },
     {
@@ -1804,7 +1824,7 @@
         "transport_aerospace.efficient_shipbuilding"
       ],
       "effects": [
-        "Maximum capacity +15%: Public transit, Sea transport (passengers), Transport & logistics, Wholesale trade"
+        "Maximum capacity +15%: Public transit, Sea transport (passengers), Trucking & warehousing, Wholesale trade"
       ]
     },
     {
@@ -2001,7 +2021,7 @@
       ],
       "unlocks": [],
       "effects": [
-        "Labor productivity +33%: Transport & logistics, Public transit, Sea transport (passengers)"
+        "Labor productivity +33%: Trucking & warehousing, Public transit, Sea transport (passengers)"
       ]
     },
     {
@@ -3763,7 +3783,8 @@
       ],
       "unlocks": [
         "health.transplant_medicine",
-        "health.robotic_surgery"
+        "health.robotic_surgery",
+        "health.extracorporeal_neonatology"
       ],
       "effects": [
         "Maximum capacity +18%: Health & social care, Medical devices"
@@ -3845,9 +3866,32 @@
         "health.transplant_medicine",
         "biotech.cell_therapies"
       ],
-      "unlocks": [],
+      "unlocks": [
+        "health.extracorporeal_neonatology"
+      ],
       "effects": [
         "Maximum capacity +42%: Health & social care"
+      ]
+    },
+    {
+      "id": "health.extracorporeal_neonatology",
+      "domain": "health",
+      "tier": 3,
+      "cost": 300,
+      "name": {
+        "en": "Extracorporeal neonatology",
+        "fr": "Néonatalogie extracorporelle"
+      },
+      "generated": false,
+      "requires": [
+        "health.intensive_care",
+        "health.regenerative_medicine"
+      ],
+      "unlocks": [
+        "health_biotech.full_ectogenesis"
+      ],
+      "effects": [
+        "Maximum capacity +12%: Health & social care"
       ]
     },
     {
@@ -4542,8 +4586,7 @@
       ],
       "unlocks": [
         "electronics.photonic_integrated_circuits",
-        "telecom_cyber.microwave_links",
-        "telecom_cyber.fiber_optics"
+        "telecom_cyber.microwave_links"
       ],
       "effects": [
         "Maximum capacity +15%: Electronic components, Telecom equipment"
@@ -4583,8 +4626,7 @@
         "digital.advanced_lithography"
       ],
       "unlocks": [
-        "military.sam.g6",
-        "telecom_cyber.six_g_networks"
+        "military.sam.g6"
       ],
       "effects": [
         "Maximum capacity +39%: Semiconductors, Telecom equipment"
@@ -4853,10 +4895,11 @@
       },
       "generated": false,
       "requires": [
-        "digital.fixed_internet",
-        "electronics.optoelectronics"
+        "digital.fixed_internet"
       ],
-      "unlocks": [],
+      "unlocks": [
+        "telecom_cyber.six_g_networks"
+      ],
       "effects": [
         "Maximum capacity +15%: Telecommunications, Telecom equipment"
       ]
@@ -4910,8 +4953,7 @@
       },
       "generated": false,
       "requires": [
-        "digital.mobile_broadband",
-        "digital.mature_fabs"
+        "digital.mobile_broadband"
       ],
       "unlocks": [
         "telecom_cyber.six_g_networks"
@@ -4953,7 +4995,7 @@
       "generated": false,
       "requires": [
         "telecom_cyber.five_g_networks",
-        "electronics.photonic_integrated_circuits"
+        "telecom_cyber.fiber_optics"
       ],
       "unlocks": [],
       "effects": [
@@ -5121,7 +5163,7 @@
         "ai_robotics.embodied_ai"
       ],
       "effects": [
-        "Labor productivity +27%: Machinery & equipment, Construction (buildings & infrastructure), Transport & logistics, Industrial minerals, Waste & recycling"
+        "Labor productivity +27%: Machinery & equipment, Construction (buildings & infrastructure), Trucking & warehousing, Industrial minerals, Waste & recycling"
       ]
     },
     {
