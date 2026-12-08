@@ -1,4 +1,4 @@
-# Technology catalog (build 27016717)
+# Technology catalog (build 27215608)
 
 Built from the game files by `tools/extract-catalog.mjs`; do not edit by hand. 274 technologies in 19 domains; 51 are equipment generations whose name the game builds from the class. Languages: cs, de, el, en, es, fr, hu, id, it, ja, ko, nl, pl, pt-BR, ru, th, tr, uk, zh-Hans.
 
