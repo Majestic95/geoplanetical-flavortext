@@ -16,18 +16,21 @@ const check = (name, ok, detail = '') => {
   if (!ok) failed++;
 };
 
-// ---- a minimal page: elements with attributes, children, siblings and textContent; a manual MutationObserver
+// ---- a minimal page: elements with attributes, children, siblings and textContent; a manual MutationObserver.
+// `domWrites` counts every change to the page (insert, remove, text), so a test can show that a pass changes nothing.
+let domWrites = 0;
 class El {
   constructor(tag) { this.tagName = tag.toUpperCase(); this.attrs = new Map(); this.children = []; this.parent = null; this.className = ''; this._text = ''; this.style = {}; }
   setAttribute(k, v) { this.attrs.set(k, String(v)); }
   getAttribute(k) { return this.attrs.has(k) ? this.attrs.get(k) : null; }
   hasAttribute(k) { return this.attrs.has(k); }
+  get classList() { return { contains: c => this.className.split(' ').includes(c) }; }
   get textContent() { return this._text; }
-  set textContent(v) { this._text = String(v); this.textWrites = (this.textWrites || 0) + 1; }
+  set textContent(v) { this._text = String(v); this.textWrites = (this.textWrites || 0) + 1; domWrites++; }
   get nextElementSibling() { const s = this.parent?.children; return s ? s[s.indexOf(this) + 1] ?? null : null; }
-  append(...els) { for (const e of els) { e.parent = this; this.children.push(e); } }
-  after(e) { const s = this.parent.children; e.parent = this.parent; s.splice(s.indexOf(this) + 1, 0, e); }
-  remove() { const s = this.parent?.children; if (s) s.splice(s.indexOf(this), 1); this.parent = null; }
+  append(...els) { for (const e of els) { e.parent = this; this.children.push(e); domWrites++; } }
+  after(e) { const s = this.parent.children; e.parent = this.parent; s.splice(s.indexOf(this) + 1, 0, e); domWrites++; }
+  remove() { const s = this.parent?.children; if (s) s.splice(s.indexOf(this), 1); this.parent = null; domWrites++; }
   *walk() { for (const c of this.children) { yield c; yield* c.walk(); } }
 }
 function page({ locale = 'en', path: p = '/game/resources/app.asar/renderer/index.html' } = {}) {
@@ -120,6 +123,98 @@ check('builds from the real texts and compiles', typeof built === 'string' && bu
 // ---- languages, with a small table
 const TABLE = { en: { 'a.one': 'One.', 'a.two': 'Two.', 'military.mbt': 'Tanks.' }, fr: { 'a.one': 'Un.' }, pt: { 'a.one': 'Um.' } };
 const small = render(template, TABLE, '1');
+
+// ---- other mods next to the head. GeoResearch (F16: its run()): for each head, keeps a `p.grs-about[data-id]` with its
+// text right after the head, else inserts one there. Replayed here as written, run after each of our passes; settled
+// means a further round of both changes nothing on the page.
+{
+  const about = { 'a.one': 'GR one.' };
+  const grs = pg => {
+    for (const h of pg.g.document.querySelectorAll('.techlab-dossier-head[data-tech-detail-node]')) {
+      const id = h.getAttribute('data-tech-detail-node'), t = about[id] || null, n = h.nextElementSibling;
+      if (n && n.classList.contains('grs-about')) { if (n.getAttribute('data-id') === id && t) continue; n.remove(); }
+      if (!t) continue;
+      const p = new El('p'); p.className = 'grs-about'; p.setAttribute('data-id', id); p.textContent = t; h.after(p);
+    }
+  };
+  const ours = col => col.children.filter(e => e.hasAttribute('data-geoplanetical-tech-flavor'));
+  const grsOf = col => col.children.filter(e => e.className === 'grs-about');
+  const rounds = (pg, n = 20) => { for (let i = 0; i < n; i++) { grs(pg); pg.mutate(); } };
+  const settled = pg => { const w = domWrites; grs(pg); pg.mutate(); return domWrites === w; };
+
+  // (a) ours first, GeoResearch after: ours steps aside, one GeoResearch text, nothing grows
+  let pg = page();
+  let p = panel(pg.html, 'a.one');
+  run(small, pg);
+  const first = !!captionAfter(p.h);
+  rounds(pg);
+  check('GeoResearch arriving after our caption: ours steps aside, one text, the page settles',
+    first && ours(p.col).length === 0 && grsOf(p.col).length === 1 && p.col.children.length === 3 && settled(pg), p.col.children.map(e => e.className).join(','));
+
+  // (b) GeoResearch first: ours inserts nothing
+  pg = page();
+  p = panel(pg.html, 'a.one');
+  grs(pg);
+  run(small, pg);
+  rounds(pg);
+  check('GeoResearch already showing: no caption of ours', ours(p.col).length === 0 && grsOf(p.col).length === 1 && p.col.children.length === 3 && settled(pg));
+
+  // (c) a technology GeoResearch has no text for: ours shows, GeoResearch inserts nothing, stable
+  pg = page();
+  p = panel(pg.html, 'a.two');
+  run(small, pg);
+  rounds(pg);
+  check('a technology without GeoResearch text keeps our caption', ours(p.col).length === 1 && ours(p.col)[0].textContent === 'Two.' &&
+    grsOf(p.col).length === 0 && p.col.children.length === 3 && settled(pg));
+
+  // (d) GeoResearch removed (its paragraph gone): ours comes back
+  pg = page();
+  p = panel(pg.html, 'a.one');
+  grs(pg);
+  run(small, pg);
+  const absent = ours(p.col).length === 0;
+  grsOf(p.col)[0].remove();
+  pg.mutate();
+  check('GeoResearch text gone: our caption comes back', absent && captionAfter(p.h)?.textContent === 'One.' && p.col.children.length === 3);
+
+  // (d2) an empty GeoResearch paragraph does not hide our caption
+  pg = page();
+  p = panel(pg.html, 'a.one');
+  const empty = new El('p'); empty.className = 'grs-about'; empty.setAttribute('data-id', 'a.one'); p.h.after(empty);
+  run(small, pg);
+  check('an empty GeoResearch paragraph does not hide our caption', ours(p.col).length === 1 && ours(p.col)[0].textContent === 'One.');
+
+  // (d3) an element that is not a head but carries a technology id does not end the scan
+  pg = page();
+  p = panel(pg.html, 'a.one');
+  run(small, pg);
+  const tagged = new El('button'); tagged.className = 'techlab-path'; tagged.setAttribute('data-tech-detail-node', 'a.two'); p.h.after(tagged);
+  pg.mutate(); pg.mutate();
+  check('a non-head element with a technology id does not end the scan', ours(p.col).length === 1 && p.col.children.length === 4);
+
+  // (e) some other mod's element between the head and our caption: ours kept where it is, not duplicated
+  pg = page();
+  p = panel(pg.html, 'a.one');
+  run(small, pg);
+  const c = captionAfter(p.h);
+  const foreign = new El('div'); foreign.className = 'someone-else'; p.h.after(foreign);
+  for (let i = 0; i < 5; i++) { pg.mutate(); if (p.h.nextElementSibling !== foreign) { p.col.children.splice(p.col.children.indexOf(foreign), 1); p.h.after(foreign); } }
+  check('another element between the head and our caption: ours kept, not duplicated', ours(p.col).length === 1 && ours(p.col)[0] === c &&
+    p.col.children.length === 4);
+
+  // (f) a pile of our captions left by 0.4.1 next to GeoResearch: cleaned up; a sibling panel's caption untouched
+  pg = page();
+  const col = new El('div'); pg.html.append(col);
+  const h1 = head('a.two'), h2 = head('a.one'), s1 = new El('section');
+  const mk = t => { const e = new El('p'); e.className = 'techlab-caption'; e.setAttribute('data-geoplanetical-tech-flavor', ''); e.textContent = t; return e; };
+  const h3 = head('a.two'), g3 = new El('p'); g3.className = 'grs-about'; g3.setAttribute('data-id', 'a.two'); g3.textContent = 'GR two.';
+  col.append(h1, mk('Two.'), mk('Two.'), mk('Two.'), s1, h2, h3, g3);
+  run(small, pg);
+  const at = e => col.children.indexOf(e);
+  check('extra captions of ours are removed; a following head and its GeoResearch text are not crossed',
+    ours(col).length === 2 && at(ours(col)[0]) === at(h1) + 1 && ours(col)[0].textContent === 'Two.' &&
+    col.children[at(h2) + 1]?.textContent === 'One.' && col.children[at(h3) + 1] === g3, col.children.map(e => e.className).join(','));
+}
 for (const [locale, id, want, name] of [
   ['fr', 'a.one', 'Un.', 'game language used when it has the text'],
   ['fr', 'a.two', 'Two.', 'English for an entry the language lacks'],

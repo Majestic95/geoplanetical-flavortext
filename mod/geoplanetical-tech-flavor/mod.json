@@ -1,7 +1,7 @@
 {
   "id": "geoplanetical-tech-flavor",
   "name": "Geoplanetical - Tech Descriptions",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Adds a short description to every technology in the research panel: what it is and how it helps your country. Changes only what the screen shows, never the simulation.",
   "format": 2,
   "builds": [

@@ -25,9 +25,12 @@ changes only what the screen shows, never the simulation.
 
 Single player. It changes only what the screen shows, never the simulation or your saves. To update, drop the new
 zip the same way, after updating the loader to 0.12.0 or later (an older loader plays an older game version, and this
-version of the mod stays off there). Version 0.4.1 is for game 1.2.3 only; 0.4.0 is the version for game 1.2.0 and
+version of the mod stays off there). Version 0.4.2 is for game 1.2.3 only; 0.4.0 is the version for game 1.2.0 and
 0.3.1 for game 1.1.5. Games saved in 1.2.0 may not load or play correctly in 1.2.3 (the game warns about them), and
 games saved in 1.1.5 or earlier are not supported, so finish your game before you update.
+
+With GeoResearch: that mod shows its own short text under a technology's name. Where it does, this mod shows
+nothing, so a technology never has two descriptions; it shows its own on every technology GeoResearch leaves without one.
 
 ## Translating the mod
 

@@ -33,14 +33,24 @@
     return null;
   };
 
-  // One caption right after each technology head the panel shows. Writes only when something differs, so the
-  // observer's reaction to its own change finds nothing to do and stops.
+  // One caption after each technology head the panel shows. Writes only when something differs, so the observer's
+  // reaction to its own change finds nothing to do and stops. The caption is looked for among the head's following
+  // siblings up to the next head, not only right after it: another mod may put its own element there, and re-inserting
+  // ours each time would make both grow without end. Another mod (GeoResearch) shows its own text for a technology in a
+  // `.grs-about` paragraph after the head: where that paragraph holds text, this caption steps aside.
   const sync = () => {
     const code = locale();
     for (const head of document.querySelectorAll('.techlab-dossier-head[data-tech-detail-node]')) {
-      const text = lookup(head.getAttribute('data-tech-detail-node') || '', code);
-      const next = head.nextElementSibling;
-      let caption = next && next.hasAttribute(MARK) ? next : null;
+      const mine = [];
+      let other = false;
+      for (let el = head.nextElementSibling; el; el = el.nextElementSibling) {
+        if (el.classList && el.classList.contains('techlab-dossier-head') && el.hasAttribute('data-tech-detail-node')) break;
+        if (el.hasAttribute(MARK)) mine.push(el);
+        else if (el.classList && el.classList.contains('grs-about') && (el.textContent || '').trim()) other = true;
+      }
+      for (const extra of mine.slice(1)) extra.remove();
+      let caption = mine[0] || null;
+      const text = other ? null : lookup(head.getAttribute('data-tech-detail-node') || '', code);
       if (!text) {
         if (caption) caption.remove();
         continue;
